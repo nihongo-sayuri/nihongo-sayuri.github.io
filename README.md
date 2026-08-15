@@ -6,13 +6,14 @@ no framework, no dependencies.
 
 **Live site:** https://nihongo-sayuri.github.io
 
-## Booking links used on the page
+## What it sells
 
 | Where | What | Price |
 | --- | --- | --- |
 | [italki](https://www.italki.com/ja/teacher/8512356?lv=1) | Trial lesson | USD $13+ |
 | [italki](https://www.italki.com/ja/teacher/8512356?lv=1) | Conversation / Grammar / Kanji / JLPT | USD $15+ |
 | [Buy Me a Coffee](https://buymeacoffee.com/nihongosayuri/e/527226) | 30-minute Zoom lesson | USD $20 |
+| [Buy Me a Coffee](https://buymeacoffee.com/nihongosayuri/e/561932) | JLPT N5 Kanji Practice Book (PDF) | USD $6.99 |
 
 ## Files
 
@@ -20,7 +21,23 @@ no framework, no dependencies.
 index.html          all page markup; 繁體中文 is the copy that ships in the HTML
 assets/styles.css   design tokens at the top, then sections in page order
 assets/main.js      the ja / zh / en dictionary and the language switcher
+assets/img/         brand art, taken from blog.nihongo-sayuri.com
 ```
+
+## Brand
+
+The page deliberately matches [blog.nihongo-sayuri.com](https://blog.nihongo-sayuri.com/)
+and [study.nihongo-sayuri.com](https://study.nihongo-sayuri.com/): coral `#E16070`
+on white and soft pink, Poppins headings over Inter body, pill buttons, rounded
+cards, and the same kimono illustration. If the blog's accent colour ever changes,
+change `--sakura` in `assets/styles.css` to match.
+
+## Sections that only some audiences see
+
+The kanji workbook section is hidden when the page is in Chinese — a reader who
+already reads hanzi does not need an N5 kanji workbook. Any element with
+`data-lang-hide="zh"` disappears in that language; the attribute takes a
+space-separated list, so `data-lang-hide="zh ja"` would work too.
 
 ## Editing the copy
 
@@ -67,6 +84,6 @@ Pushing to `main` publishes to GitHub Pages automatically.
 
 ## To do
 
-- Add a photo of Sayuri to the about section (the red seal is a placeholder).
-- Add podcast / YouTube / Instagram links to the footer once the URLs are settled.
+- Add YouTube / Instagram / Threads links to the footer.
 - Add student testimonials, once there are a few worth quoting.
+- Swap the illustration for a photo of Sayuri if one is ever preferred.

@@ -8,11 +8,12 @@
 <meta property="og:title" content="Sayuri 日文課 | 一對一線上日語教學">
 <meta property="og:description" content="來自福岡的日語教師 Sayuri。一對一線上日文課、JLPT 對策、會話與漢字練習。體驗課 USD $13 起。">
 <meta property="og:type" content="website">
+<meta name="theme-color" content="#E16070">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@400;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Inter:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/styles.css">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%2316305C'/><text x='50' y='72' font-size='62' text-anchor='middle' fill='%23EDA92E' font-family='serif'>さ</text></svg>">
+<link rel="icon" href="assets/img/sayuri-avatar.png">
 </head>
 <body>
 
@@ -21,13 +22,14 @@
 <header class="topbar">
   <div class="wrap topbar__inner">
     <a class="brand" href="#top">
-      <span class="brand__seal" aria-hidden="true">さ</span>
+      <img class="brand__avatar" src="assets/img/sayuri-avatar.png" alt="" width="36" height="36">
       <span class="brand__name">Sayuri<span class="brand__sub" data-i18n="brand.sub">日本語教室</span></span>
     </a>
 
     <nav class="topnav" aria-label="Sections">
       <a href="#about" data-i18n="nav.about">老師</a>
       <a href="#lessons" data-i18n="nav.lessons">課程</a>
+      <a href="#book" data-i18n="nav.book" data-lang-hide="zh">練習本</a>
       <a href="#how" data-i18n="nav.how">預約方式</a>
       <a href="#faq" data-i18n="nav.faq">常見問題</a>
     </nav>
@@ -47,6 +49,8 @@
     <div class="hero__grid" aria-hidden="true"></div>
     <div class="wrap hero__inner">
 
+      <div class="hero__copy">
+
       <p class="hero__eyebrow" data-i18n="hero.eyebrow">福岡出身・日本語教師 Sayuri</p>
 
       <h1 class="hero__title">
@@ -65,6 +69,12 @@
           <span class="btn__meta">USD $20</span>
         </a>
       </div>
+
+      </div><!-- /.hero__copy -->
+
+      <figure class="hero__figure">
+        <img class="hero__img" src="assets/img/sayuri-mascot.png" alt="" width="613" height="900">
+      </figure>
 
       <dl class="stats">
         <div class="stats__item">
@@ -95,7 +105,6 @@
       </div>
 
       <div class="card card--creds">
-        <span class="hanko" aria-hidden="true"><span>さ<br>ゆ<br>り</span></span>
         <ul class="creds">
           <li data-i18n="cred.1">日本語教育能力檢定測驗　合格</li>
           <li data-i18n="cred.2">日本語教師養成講座 420 小時　修了</li>
@@ -182,11 +191,53 @@
     </div>
   </section>
 
+  <!-- ── KANJI PRACTICE BOOK ────────────────────────────────── -->
+  <!-- Hidden for Chinese readers: they already read kanji, so an N5 kanji
+       workbook is not something this audience needs. -->
+  <section class="section section--tint" id="book" data-lang-hide="zh">
+    <div class="wrap book">
+
+      <figure class="book__visual">
+        <div class="book__grid" aria-hidden="true">
+          <span class="book__cell">日</span>
+          <span class="book__cell">本</span>
+          <span class="book__cell">語</span>
+          <span class="book__cell">山</span>
+          <span class="book__cell book__cell--ghost">川</span>
+          <span class="book__cell book__cell--ghost">田</span>
+          <span class="book__cell book__cell--ghost">人</span>
+          <span class="book__cell book__cell--ghost">口</span>
+          <span class="book__cell book__cell--ghost">火</span>
+        </div>
+      </figure>
+
+      <div class="book__copy">
+        <p class="book__badge" data-i18n="book.badge">PDF 電子書</p>
+        <h2 class="h2" data-i18n="book.title">JLPT N5 漢字練習本</h2>
+        <p class="body" data-i18n="book.lead">N5 範圍的 121 個漢字，一格一格慢慢寫。下載後自己印，同一頁想寫幾次就寫幾次 —— 漢字是靠手記住的，不是靠看。</p>
+
+        <ul class="book__specs">
+          <li><b>121</b> <span data-i18n="book.spec.kanji">個 N5 漢字</span></li>
+          <li><b>279</b> <span data-i18n="book.spec.pages">頁</span></li>
+          <li data-i18n="book.spec.format">PDF ・ 下載後可重複列印</li>
+        </ul>
+
+        <div class="book__actions">
+          <span class="book__price">USD $6.99</span>
+          <a class="btn btn--primary" href="https://buymeacoffee.com/nihongosayuri/e/561932" target="_blank" rel="noopener">
+            <span data-i18n="book.cta">下載練習本</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
   <!-- ── HOW TO BOOK ────────────────────────────────────────── -->
   <section class="section section--how" id="how">
     <div class="wrap">
-      <p class="eyebrow eyebrow--light" data-i18n="how.eyebrow">預約方式</p>
-      <h2 class="h2 h2--light" data-i18n="how.title">四個步驟，第一堂課就能上</h2>
+      <p class="eyebrow" data-i18n="how.eyebrow">預約方式</p>
+      <h2 class="h2" data-i18n="how.title">四個步驟，第一堂課就能上</h2>
 
       <ol class="steps">
         <li class="step">
@@ -215,7 +266,7 @@
         <a class="btn btn--primary" href="https://www.italki.com/ja/teacher/8512356?lv=1" target="_blank" rel="noopener">
           <span data-i18n="how.cta1">前往 italki 課表</span>
         </a>
-        <a class="btn btn--outline" href="https://buymeacoffee.com/nihongosayuri/e/527226" target="_blank" rel="noopener">
+        <a class="btn btn--ghost" href="https://buymeacoffee.com/nihongosayuri/e/527226" target="_blank" rel="noopener">
           <span data-i18n="how.cta2">購買 30 分鐘單堂課</span>
         </a>
       </div>
@@ -276,9 +327,11 @@
 <footer class="footer">
   <div class="wrap footer__inner">
     <p class="footer__name">Sayuri<span class="footer__sub" data-i18n="brand.sub">日本語教室</span></p>
-    <nav class="footer__links" aria-label="Booking links">
+    <nav class="footer__links" aria-label="Booking and content links">
       <a href="https://www.italki.com/ja/teacher/8512356?lv=1" target="_blank" rel="noopener">italki</a>
-      <a href="https://buymeacoffee.com/nihongosayuri/e/527226" target="_blank" rel="noopener">Buy Me a Coffee</a>
+      <a href="https://buymeacoffee.com/nihongosayuri" target="_blank" rel="noopener">Buy Me a Coffee</a>
+      <a href="https://blog.nihongo-sayuri.com/" target="_blank" rel="noopener">Blog ・ Podcast</a>
+      <a href="https://study.nihongo-sayuri.com/" target="_blank" rel="noopener">にほんごタイム</a>
     </nav>
     <p class="footer__note" data-i18n="footer.note">價格與課程資訊以各平台頁面為準。</p>
   </div>

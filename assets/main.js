@@ -24,6 +24,7 @@
       'brand.sub': '日本語教室',
       'nav.about': '老師',
       'nav.lessons': '課程',
+      'nav.book': '練習本',
       'nav.how': '預約方式',
       'nav.faq': '常見問題',
 
@@ -67,6 +68,14 @@
       'lesson.bmc.body': '不想開 italki 帳號的話，可以走這個。直接線上結帳，我再跟你約時間並寄 Zoom 連結。',
       'lessons.note': '價格為 italki 頁面標示之起始價（美元），實際金額、課程長度與優惠以平台頁面為準。',
 
+      'book.badge': 'PDF 電子書',
+      'book.title': 'JLPT N5 漢字練習本',
+      'book.lead': 'N5 範圍的 121 個漢字，一格一格慢慢寫。下載後自己印，同一頁想寫幾次就寫幾次 —— 漢字是靠手記住的，不是靠看。',
+      'book.spec.kanji': '個 N5 漢字',
+      'book.spec.pages': '頁',
+      'book.spec.format': 'PDF ・ 下載後可重複列印',
+      'book.cta': '下載練習本',
+
       'how.eyebrow': '預約方式',
       'how.title': '四個步驟，第一堂課就能上',
       'how.1.title': '選平台',
@@ -106,6 +115,7 @@
       'brand.sub': '日本語教室',
       'nav.about': '講師',
       'nav.lessons': 'レッスン',
+      'nav.book': '練習帳',
       'nav.how': '予約方法',
       'nav.faq': 'よくある質問',
 
@@ -149,6 +159,14 @@
       'lesson.bmc.body': 'italki のアカウントを作らずに受けたい方向けです。オンラインで決済したあと、日時を決めて Zoom のリンクをお送りします。',
       'lessons.note': '価格は italki に表示されている開始価格（米ドル）です。実際の金額・レッスン時間・割引は各プラットフォームのページをご確認ください。',
 
+      'book.badge': 'PDF 教材',
+      'book.title': 'JLPT N5 漢字練習帳',
+      'book.lead': 'N5 レベルの漢字121字を、マス目にひとつずつ書いて覚える練習帳です。ダウンロードして印刷すれば、同じページを何回でも練習できます。漢字は目で見るより、手で書いたほうが残ります。',
+      'book.spec.kanji': '字（N5 漢字）',
+      'book.spec.pages': 'ページ',
+      'book.spec.format': 'PDF・何度でも印刷できます',
+      'book.cta': '練習帳をダウンロード',
+
       'how.eyebrow': '予約方法',
       'how.title': '4ステップで、最初のレッスンまで',
       'how.1.title': 'プラットフォームを選ぶ',
@@ -188,6 +206,7 @@
       'brand.sub': 'Japanese lessons',
       'nav.about': 'Teacher',
       'nav.lessons': 'Lessons',
+      'nav.book': 'Workbook',
       'nav.how': 'How to book',
       'nav.faq': 'FAQ',
 
@@ -231,6 +250,14 @@
       'lesson.bmc.body': "For anyone who'd rather not set up an italki account. Pay online, then we agree on a time and I send you a Zoom link.",
       'lessons.note': 'Prices are the starting rates shown on italki, in USD. The exact amount, lesson length and any discounts are whatever the platform page says.',
 
+      'book.badge': 'PDF workbook',
+      'book.title': 'JLPT N5 Kanji Practice Book',
+      'book.lead': 'All 121 kanji in the N5 range, one square at a time. Download it, print it, and write the same page as many times as you need — kanji stick through your hand, not your eyes.',
+      'book.spec.kanji': 'N5 kanji',
+      'book.spec.pages': 'pages',
+      'book.spec.format': 'PDF · print it as often as you like',
+      'book.cta': 'Get the workbook',
+
       'how.eyebrow': 'How to book',
       'how.title': 'Four steps to your first lesson',
       'how.1.title': 'Choose a platform',
@@ -268,6 +295,7 @@
   var nodes    = document.querySelectorAll('[data-i18n]');
   var rubies   = document.querySelectorAll('[data-rt-ja]');
   var buttons  = document.querySelectorAll('.langswitch__btn');
+  var hideable = document.querySelectorAll('[data-lang-hide]');
 
   function detect() {
     var fromQuery = new URLSearchParams(location.search).get('lang');
@@ -306,6 +334,12 @@
         gloss.textContent = reading;
         rt.appendChild(gloss);
       }
+    });
+
+    // Some sections only make sense to some audiences — the N5 kanji workbook
+    // is not something a Chinese reader needs.
+    hideable.forEach(function (el) {
+      el.hidden = el.dataset.langHide.split(/\s+/).indexOf(lang) !== -1;
     });
 
     buttons.forEach(function (btn) {
