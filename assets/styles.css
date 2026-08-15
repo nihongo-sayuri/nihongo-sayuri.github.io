@@ -573,6 +573,114 @@ rt {
 }
 .card__link:hover { color: var(--sakura-deep); border-bottom-color: var(--sakura); }
 
+/* ── reviews ──────────────────────────────────────────────── */
+
+.rating {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px 34px;
+  margin-top: 26px;
+  padding: 20px 26px;
+  border-radius: var(--r);
+  background: var(--white);
+  border: 1px solid var(--border-pink);
+}
+
+.rating__score {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+  font-family: var(--display);
+  font-size: 38px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+}
+
+.rating__stars {
+  font-size: 18px;
+  letter-spacing: 0.1em;
+  color: var(--sakura);
+}
+
+.rating__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 30px;
+  margin: 0;
+  padding-left: 30px;
+  border-left: 1px solid var(--border);
+}
+
+.rating__meta dt {
+  font-size: 12.5px;
+  color: var(--ink-55);
+}
+
+.rating__meta dd {
+  margin: 2px 0 0;
+  font-family: var(--display);
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.reviews {
+  list-style: none;
+  margin: 18px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 18px;
+}
+
+.card--review {
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow);
+}
+
+.card--review blockquote {
+  margin: 0 0 18px;
+  font-size: 14.5px;
+  line-height: 1.9;
+  color: var(--ink-70);
+}
+
+.card--review blockquote::before {
+  content: "";
+  display: block;
+  width: 26px;
+  height: 3px;
+  margin-bottom: 14px;
+  border-radius: 2px;
+  background: var(--sakura);
+}
+
+.review__by {
+  margin: auto 0 0;
+  font-family: var(--display);
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.review__meta {
+  display: block;
+  margin-top: 2px;
+  font-family: var(--body);
+  font-size: 12.5px;
+  font-weight: 400;
+  color: var(--ink-55);
+}
+
+@media (max-width: 560px) {
+  .rating__meta { padding-left: 0; border-left: 0; }
+}
+
 /* ── kanji practice book ──────────────────────────────────── */
 
 .book {

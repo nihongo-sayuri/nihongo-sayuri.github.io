@@ -47,6 +47,15 @@
       'cred.3': '日文母語（福岡出身）',
       'cred.4': '可用中文・英文輔助說明',
 
+      'reviews.eyebrow': '學生評價',
+      'reviews.title': '299 則評價，平均 5.0',
+      'reviews.stat.reviews': 'italki 評價數',
+      'reviews.stat.students': '累計學生',
+      'reviews.stat.attendance': '出席率',
+      'reviews.lessons': '堂課',
+      'reviews.more': '在 italki 看全部 299 則評價 →',
+      'nav.reviews': '評價',
+
       'lessons.eyebrow': '課程方案',
       'lessons.title': '選一個最接近你現在需求的',
       'lessons.lead': '全部都是一對一線上課，內容可以依你的程度和目標調整。第一次上課建議先從體驗課開始。',
@@ -138,6 +147,15 @@
       'cred.3': '日本語ネイティブ（福岡出身）',
       'cred.4': '中国語・英語での補助説明が可能',
 
+      'reviews.eyebrow': '受講生の声',
+      'reviews.title': 'レビュー299件、平均5.0',
+      'reviews.stat.reviews': 'italki レビュー',
+      'reviews.stat.students': '受講生',
+      'reviews.stat.attendance': '出席率',
+      'reviews.lessons': 'レッスン',
+      'reviews.more': 'italki で299件すべてのレビューを見る →',
+      'nav.reviews': 'レビュー',
+
       'lessons.eyebrow': 'レッスン',
       'lessons.title': '今のあなたに近いものを選んでください',
       'lessons.lead': 'すべてマンツーマンのオンラインレッスンです。レベルと目標に合わせて内容を調整します。はじめての方は体験レッスンからどうぞ。',
@@ -228,6 +246,15 @@
       'cred.2': 'Completed the 420-hour teacher training course',
       'cred.3': 'Native Japanese speaker (Fukuoka)',
       'cred.4': 'Explanations available in English and Chinese',
+
+      'reviews.eyebrow': 'Student reviews',
+      'reviews.title': '299 reviews, averaging 5.0',
+      'reviews.stat.reviews': 'italki reviews',
+      'reviews.stat.students': 'Students taught',
+      'reviews.stat.attendance': 'Attendance',
+      'reviews.lessons': 'lessons',
+      'reviews.more': 'Read all 299 reviews on italki →',
+      'nav.reviews': 'Reviews',
 
       'lessons.eyebrow': 'Lessons',
       'lessons.title': 'Pick the one closest to where you are now',
