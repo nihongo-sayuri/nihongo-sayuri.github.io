@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nihongo-sayuri.github.io/sitemap.xml
+Sitemap: https://nihongo-sayuri.com/sitemap.xml

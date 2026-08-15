@@ -4,7 +4,7 @@ A single-page, trilingual (繁體中文 / 日本語 / English) marketing site fo
 online Japanese lessons. Static HTML, CSS and one small JS file — no build step,
 no framework, no dependencies.
 
-**Live site:** https://nihongo-sayuri.github.io
+**Live site:** https://nihongo-sayuri.com
 
 ## What it sells
 
