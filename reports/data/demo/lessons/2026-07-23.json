@@ -1,0 +1,153 @@
+{
+  "date": "2026-07-23",
+  "durationMin": 50,
+  "summary": {
+    "ja": "{先週|せんしゅう}の{旅行|りょこう}の{話|はなし}をしました。{形容詞|けいようし}の{過去形|かこけい}と、{場所|ばしょ}の「で」と「に」を{練習|れんしゅう}しました。",
+    "en": "We talked about your trip last week, and practiced the past tense of adjectives and the particles で / に for places."
+  },
+  "topics": ["{旅行|りょこう}の{思|おも}い{出|で}", "{形容詞|けいようし}の{過去形|かこけい}", "で/に"],
+  "textbookRefs": ["げんき I · L6 · p.150–156", "げんき I · L5"],
+  "mistakeCounts": { "particles": 2, "conjugation": 2, "vocabulary": 2, "wordOrder": 1 },
+  "mistakes": [
+    {
+      "said": "{楽|たの}しいでした",
+      "corrected": "{楽|たの}しかったです",
+      "why": "い-adjectives make their own past tense ({楽|たの}しい → {楽|たの}しかった) — です cannot follow the plain い-form directly.",
+      "category": "conjugation",
+      "audio": null
+    },
+    {
+      "said": "いらないでした",
+      "corrected": "いらなかったです",
+      "why": "いらない ('not needed') ends in い and conjugates the same way: いらなかった, then です.",
+      "category": "conjugation",
+      "audio": null
+    },
+    {
+      "said": "{排気汚染|はいきおせん}、だからそこに{行|い}かない",
+      "corrected": "{大気汚染|たいきおせん}だから、そこに{行|い}かない",
+      "why": "The word for air pollution is {大気汚染|たいきおせん} ({大気|たいき} = the atmosphere). {排気|はいき} means exhaust gas from an engine, so {排気汚染|はいきおせん} isn't a word you'll hear.",
+      "category": "vocabulary",
+      "audio": null
+    },
+    {
+      "said": "{普通|ふつう}、{日|ひ}の{前|まえ}に",
+      "corrected": "{普通|ふつう}、{前|まえ}の{日|ひ}に",
+      "why": "In Japanese the modifier comes first, so 'the day before' is {前|まえ}の{日|ひ} — the reverse order of English. {日|ひ}の{前|まえ} would mean 'in front of the day'.",
+      "category": "wordOrder",
+      "audio": null
+    },
+    {
+      "said": "{日本|にほん}にカラオケをしてみたい",
+      "corrected": "{日本|にほん}でカラオケをしてみたい",
+      "why": "When you say where an action happens, use で, not に. に marks a destination or a place something exists, but カラオケをする is an action you do in that place.",
+      "category": "particles",
+      "audio": null
+    },
+    {
+      "said": "{私|わたし}の{家|いえ}にいつも{歌|うた}える",
+      "corrected": "{私|わたし}の{家|いえ}でいつも{歌|うた}えます",
+      "why": "Same point again: singing is an action, so the place takes で — {家|いえ}で{歌|うた}います / {家|いえ}で{歌|うた}えます.",
+      "category": "particles",
+      "audio": null
+    }
+  ],
+  "grammar": [
+    {
+      "name": "{好|す}き（な）／きらい（な）",
+      "gloss": "like / dislike",
+      "status": "mastered",
+      "textbookExample": "ロバートさんは{日本語|にほんご}のクラスが{好|す}きです。",
+      "pageRef": "p.135",
+      "you": "{宿題|しゅくだい}の{好|す}き・{嫌|きら}い{問題|もんだい}を{全問正解|ぜんもんせいかい}: {日本語|にほんご}の{授業|じゅぎょう}が{大好|だいす}きです／{月曜日|げつようび}が{大嫌|だいきら}いです"
+    },
+    {
+      "name": "Past Tense of Verbs",
+      "gloss": "ました／ませんでした",
+      "status": "mastered",
+      "you": "{休|やす}みました"
+    },
+    {
+      "name": "Adjectives (Past Tense)",
+      "gloss": "い/な形容詞の過去形",
+      "status": "practiced",
+      "textbookExample": "さむかったです",
+      "pageRef": "p.133",
+      "you": "{寒|さむ}かったです／{高|たか}くなかったです",
+      "fixed": [
+        { "from": "{寒|さむ}いじゃなかったです", "to": "{寒|さむ}くなかったです" },
+        { "from": "{今週|こんしゅう}は{楽|たの}しいです", "to": "{今週|こんしゅう}は{楽|たの}しかったです" },
+        { "from": "{天気|てんき}は{寒|さむ}いかったです", "to": "{天気|てんき}は{寒|さむ}かったです" }
+      ]
+    }
+  ],
+  "keywords": [
+    {
+      "word": "{大気汚染|たいきおせん}",
+      "meaning": "air pollution",
+      "example": "{大気汚染|たいきおせん}だから、そこに{行|い}きたくないです。",
+      "audio": null
+    },
+    {
+      "word": "{前|まえ}の{日|ひ}",
+      "meaning": "the day before",
+      "example": "{旅行|りょこう}の{前|まえ}の{日|ひ}に、かばんを{準備|じゅんび}しました。",
+      "audio": null
+    },
+    {
+      "word": "{思|おも}い{出|で}",
+      "meaning": "a memory (of an event)",
+      "example": "{京都|きょうと}のいい{思|おも}い{出|で}になりました。",
+      "audio": null
+    }
+  ],
+  "flashcards": [
+    { "front": "{楽|たの}しい → past tense?", "back": "{楽|たの}しかったです", "audio": null },
+    { "front": "いらない → past tense?", "back": "いらなかったです", "audio": null },
+    { "front": "air pollution", "back": "{大気汚染|たいきおせん}", "audio": null },
+    { "front": "the day before", "back": "{前|まえ}の{日|ひ}", "audio": null },
+    { "front": "{日本|にほん}（で／に）カラオケをしたい", "back": "{日本|にほん}で カラオケをしたい — actions take で", "audio": null },
+    { "front": "a memory (of an event)", "back": "{思|おも}い{出|で}", "audio": null }
+  ],
+  "quiz": [
+    {
+      "q": "「{昨日|きのう}のパーティーは＿＿＿」 — which is correct?",
+      "choices": ["{楽|たの}しいでした", "{楽|たの}しかったです", "{楽|たの}しいだったです"],
+      "answer": 1,
+      "explain": "い-adjectives conjugate themselves: {楽|たの}しい → {楽|たの}しかった、then です。"
+    },
+    {
+      "q": "「{家|いえ}＿＿{歌|うた}います」 — which particle?",
+      "choices": ["に", "で", "へ"],
+      "answer": 1,
+      "explain": "{歌|うた}う is an action, so the place of the action takes で。"
+    },
+    {
+      "q": "'The day before' in Japanese is…",
+      "choices": ["{日|ひ}の{前|まえ}", "{前|まえ}の{日|ひ}"],
+      "answer": 1,
+      "explain": "The modifier comes first: {前|まえ}の{日|ひ}。{日|ひ}の{前|まえ} would be 'in front of the day'."
+    },
+    {
+      "q": "「{高|たか}い」の{否定|ひてい}の{過去形|かこけい}は？",
+      "choices": ["{高|たか}くなかったです", "{高|たか}いじゃなかったです", "{高|たか}くないでした"],
+      "answer": 0,
+      "explain": "{高|たか}い → {高|たか}くない → {高|たか}くなかった + です。"
+    }
+  ],
+  "metrics": {
+    "speedCharsPerMin": 72,
+    "talkSharePct": 38,
+    "connectivesPer100": 0.5,
+    "avgAnswerChars": 14
+  },
+  "focusNext": "{形容詞|けいようし}の{過去形|かこけい}をもう{一度|いちど}。Remember: {大切|たいせつ} needs に before する — {大切|たいせつ}にする, not {大切|たいせつ}する。",
+  "teacher": {
+    "discussed": "{先週|せんしゅう}の{京都旅行|きょうとりょこう}の{話|はなし}。{形容詞|けいようし}の{過去形|かこけい}でつまずくことが{多|おお}い。カラオケの{話題|わだい}で{盛|も}り{上|あ}がった。",
+    "nextTasks": [
+      "{形容詞|けいようし}の{過去形|かこけい}のドリル(5{分|ふん}ウォームアップ)",
+      "で/にの{使|つか}い{分|わ}けをもう{一度|いちど}",
+      "げんき I L7 の{予習|よしゅう}チェック"
+    ]
+  }
+}

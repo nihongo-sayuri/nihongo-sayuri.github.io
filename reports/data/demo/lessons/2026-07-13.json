@@ -1,0 +1,88 @@
+{
+  "date": "2026-07-13",
+  "durationMin": 50,
+  "summary": {
+    "ja": "{週末|しゅうまつ}にしたことを{話|はな}しました。{動詞|どうし}の{過去形|かこけい}(ました／ませんでした)を{中心|ちゅうしん}に{練習|れんしゅう}しました。",
+    "en": "We talked about your weekend and focused on the polite past tense of verbs."
+  },
+  "topics": ["{週末|しゅうまつ}の{話|はなし}", "ました／ませんでした"],
+  "textbookRefs": ["げんき I · L4 · p.106–110"],
+  "mistakeCounts": { "particles": 2, "conjugation": 2, "vocabulary": 3, "wordOrder": 1 },
+  "mistakes": [
+    {
+      "said": "{映画|えいが}を{見|み}るました",
+      "corrected": "{映画|えいが}を{見|み}ました",
+      "why": "ます attaches to the verb stem: {見|み}る → {見|み} → {見|み}ました. The dictionary form and ました never stack.",
+      "category": "conjugation",
+      "audio": null
+    },
+    {
+      "said": "{友達|ともだち}と{公園|こうえん}を{散歩|さんぽ}に{行|い}きました",
+      "corrected": "{友達|ともだち}と{公園|こうえん}に{散歩|さんぽ}に{行|い}きました",
+      "why": "The destination of {行|い}く takes に (or へ). {公園|こうえん}を{散歩|さんぽ}する is also fine — but then drop the second に{行|い}きました.",
+      "category": "particles",
+      "audio": null
+    },
+    {
+      "said": "とても{面白|おもしろ}い{映画|えいが}じゃなかったでした",
+      "corrected": "あまり{面白|おもしろ}い{映画|えいが}じゃなかったです",
+      "why": "じゃなかった is already past — です follows it as-is. And with a negative, あまり sounds more natural than とても.",
+      "category": "vocabulary",
+      "audio": null
+    }
+  ],
+  "grammar": [
+    {
+      "name": "Past Tense of Verbs",
+      "gloss": "ました／ませんでした",
+      "status": "practiced",
+      "textbookExample": "{昨日|きのう}、{勉強|べんきょう}しました。",
+      "pageRef": "p.106",
+      "you": "{映画|えいが}を{見|み}ました／{勉強|べんきょう}しませんでした",
+      "fixed": [
+        { "from": "{見|み}るました", "to": "{見|み}ました" }
+      ]
+    }
+  ],
+  "keywords": [
+    {
+      "word": "{散歩|さんぽ}する",
+      "meaning": "to take a walk",
+      "example": "{朝|あさ}、{公園|こうえん}を{散歩|さんぽ}しました。",
+      "audio": null
+    },
+    {
+      "word": "あまり〜ない",
+      "meaning": "not very ~ (with negative)",
+      "example": "あまり{面白|おもしろ}くなかったです。",
+      "audio": null
+    }
+  ],
+  "flashcards": [
+    { "front": "{見|み}る → polite past?", "back": "{見|み}ました", "audio": null },
+    { "front": "to take a walk", "back": "{散歩|さんぽ}する", "audio": null },
+    { "front": "'not very interesting' (past)", "back": "あまり{面白|おもしろ}くなかったです", "audio": null }
+  ],
+  "quiz": [
+    {
+      "q": "「{昨日|きのう}、テレビを＿＿＿」",
+      "choices": ["{見|み}るました", "{見|み}ました", "{見|み}たでした"],
+      "answer": 1,
+      "explain": "ますは{動詞|どうし}のステムにつきます: {見|み}る → {見|み}ました。"
+    }
+  ],
+  "metrics": {
+    "speedCharsPerMin": 61,
+    "talkSharePct": 33,
+    "connectivesPer100": 0.3,
+    "avgAnswerChars": 11
+  },
+  "focusNext": "{動詞|どうし}の{過去形|かこけい}はほぼOK。{次|つぎ}は{形容詞|けいようし}の{過去形|かこけい}に{進|すす}みます。",
+  "teacher": {
+    "discussed": "{週末|しゅうまつ}の{話|はなし}({映画|えいが}、{散歩|さんぽ})。{動詞|どうし}の{過去形|かこけい}は{安定|あんてい}してきた。",
+    "nextTasks": [
+      "{形容詞|けいようし}の{過去形|かこけい}を{導入|どうにゅう}(げんき I L5)",
+      "あまり〜ないの{復習|ふくしゅう}"
+    ]
+  }
+}

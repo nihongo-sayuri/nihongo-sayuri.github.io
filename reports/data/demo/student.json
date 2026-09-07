@@ -1,0 +1,52 @@
+{
+  "name": "Lisa",
+  "textbook": "げんき I",
+  "lessons": ["2026-07-13", "2026-07-16", "2026-07-20", "2026-07-23"],
+  "textbookProgress": [
+    {
+      "book": "げんき I",
+      "progress": "L6 まで (p.156)",
+      "note": "L5の{形容詞|けいようし}の{過去形|かこけい}をもう{一度|いちど}{復習|ふくしゅう}してからL7へ。"
+    }
+  ],
+  "diagnostic": {
+    "date": "2026-07-23",
+    "jlpt": { "level": "N5", "sub": "upper" },
+    "cefr": "A1+",
+    "comment": "You can hold a conversation about daily life and past events, and your fluency is ahead of your grammar. Adjective past tense and the で/に particles are what separate you from solid N4.",
+    "scores": {
+      "vocabulary": 2.5,
+      "grammarAccuracy": 2.0,
+      "grammarRange": 2.0,
+      "fluency": 3.0,
+      "interaction": 2.5,
+      "coherence": 2.5
+    },
+    "metrics": {
+      "speedCharsPerMin": 72,
+      "talkSharePct": 38,
+      "connectivesPer100": 0.5,
+      "avgAnswerChars": 14
+    },
+    "heard": [
+      {
+        "axis": "Vocabulary",
+        "score": 2.5,
+        "quote": "{大気汚染|たいきおせん}だから、そこに{行|い}かない",
+        "comment": "You reach for abstract words like {大気汚染|たいきおせん} — great sign. When the exact word is missing you sometimes build one that does not exist; keep guessing out loud, it is how the gaps get found."
+      },
+      {
+        "axis": "Grammar accuracy",
+        "score": 2.0,
+        "quote": "{楽|たの}しいでした → {楽|たの}しかったです",
+        "comment": "い-adjective past tense is the single biggest source of mistakes right now. Drill {楽|たの}しかった・{寒|さむ}かった・よかった until they come out without thinking."
+      },
+      {
+        "axis": "Fluency",
+        "score": 3.0,
+        "quote": "",
+        "comment": "You keep talking even when you are unsure — this is your strongest axis. Next step: connect sentences with だから・でも instead of stopping between them."
+      }
+    ]
+  }
+}

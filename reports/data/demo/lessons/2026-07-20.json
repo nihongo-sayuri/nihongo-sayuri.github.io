@@ -1,0 +1,103 @@
+{
+  "date": "2026-07-20",
+  "durationMin": 50,
+  "summary": {
+    "ja": "{夏|なつ}の{予定|よてい}と{天気|てんき}の{話|はなし}をしました。{形容詞|けいようし}の{過去形|かこけい}を{導入|どうにゅう}して、たくさん{練習|れんしゅう}しました。",
+    "en": "We talked about summer plans and the weather, and introduced the past tense of adjectives with lots of practice."
+  },
+  "topics": ["{夏|なつ}の{予定|よてい}", "{天気|てんき}", "{形容詞|けいようし}の{過去形|かこけい}"],
+  "textbookRefs": ["げんき I · L5 · p.132–134", "げんき I · L6"],
+  "mistakeCounts": { "particles": 3, "conjugation": 3, "vocabulary": 4, "wordOrder": 1 },
+  "mistakes": [
+    {
+      "said": "{先週|せんしゅう}は{暑|あつ}いでした",
+      "corrected": "{先週|せんしゅう}は{暑|あつ}かったです",
+      "why": "い-adjectives make their own past tense: {暑|あつ}い → {暑|あつ}かった, then です.",
+      "category": "conjugation",
+      "audio": null
+    },
+    {
+      "said": "{海|うみ}に{泳|およ}ぎます",
+      "corrected": "{海|うみ}で{泳|およ}ぎます",
+      "why": "{泳|およ}ぐ is an action, so the place takes で. {海|うみ}に{行|い}きます is に because {行|い}く is movement to a destination.",
+      "category": "particles",
+      "audio": null
+    },
+    {
+      "said": "{天気|てんき}がいいだったら",
+      "corrected": "{天気|てんき}がよかったら",
+      "why": "いい conjugates from よい: よかった／よくない — never いいだった.",
+      "category": "conjugation",
+      "audio": null
+    },
+    {
+      "said": "ホットの{日|ひ}",
+      "corrected": "{暑|あつ}い{日|ひ}",
+      "why": "For weather, use {暑|あつ}い. ホット is mostly for drinks (ホットコーヒー).",
+      "category": "vocabulary",
+      "audio": null
+    }
+  ],
+  "grammar": [
+    {
+      "name": "Adjectives (Past Tense)",
+      "gloss": "い/な形容詞の過去形",
+      "status": "introduced",
+      "textbookExample": "さむかったです",
+      "pageRef": "p.133",
+      "you": "{暑|あつ}かったです",
+      "fixed": [
+        { "from": "{暑|あつ}いでした", "to": "{暑|あつ}かったです" },
+        { "from": "いいだったら", "to": "よかったら" }
+      ]
+    }
+  ],
+  "keywords": [
+    {
+      "word": "{蒸|む}し{暑|あつ}い",
+      "meaning": "hot and humid",
+      "example": "{日本|にほん}の{夏|なつ}は{蒸|む}し{暑|あつ}いです。",
+      "audio": null
+    },
+    {
+      "word": "{梅雨|つゆ}",
+      "meaning": "the rainy season",
+      "example": "{六月|ろくがつ}は{梅雨|つゆ}で、{雨|あめ}が{多|おお}いです。",
+      "audio": null
+    }
+  ],
+  "flashcards": [
+    { "front": "{暑|あつ}い → past tense?", "back": "{暑|あつ}かったです", "audio": null },
+    { "front": "いい → past tense?", "back": "よかったです", "audio": null },
+    { "front": "hot and humid", "back": "{蒸|む}し{暑|あつ}い", "audio": null },
+    { "front": "the rainy season", "back": "{梅雨|つゆ}", "audio": null }
+  ],
+  "quiz": [
+    {
+      "q": "「{昨日|きのう}は{天気|てんき}が＿＿＿」",
+      "choices": ["いいでした", "よかったです", "いかったです"],
+      "answer": 1,
+      "explain": "いいはよいから{変化|へんか}します: よかったです。"
+    },
+    {
+      "q": "「{海|うみ}＿＿{泳|およ}ぎます」",
+      "choices": ["に", "で"],
+      "answer": 1,
+      "explain": "{泳|およ}ぐはアクションなので、{場所|ばしょ}はでを{取|と}ります。"
+    }
+  ],
+  "metrics": {
+    "speedCharsPerMin": 68,
+    "talkSharePct": 36,
+    "connectivesPer100": 0.4,
+    "avgAnswerChars": 13
+  },
+  "focusNext": "{形容詞|けいようし}の{過去形|かこけい}をウォームアップで{毎回|まいかい}ドリル。いい→よかったに{注意|ちゅうい}。",
+  "teacher": {
+    "discussed": "{夏|なつ}の{予定|よてい}と{天気|てんき}。{形容詞|けいようし}の{過去形|かこけい}を{導入|どうにゅう}。ミスは{多|おお}かったが{新|あたら}しい{文法|ぶんぽう}なので{想定内|そうていない}。",
+    "nextTasks": [
+      "{形容詞|けいようし}の{過去形|かこけい}ドリル({肯定|こうてい}・{否定|ひてい})",
+      "で/にの{使|つか}い{分|わ}け({海|うみ}で{泳|およ}ぐ・{海|うみ}に{行|い}く)"
+    ]
+  }
+}

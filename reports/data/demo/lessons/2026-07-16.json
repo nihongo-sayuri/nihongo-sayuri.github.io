@@ -1,0 +1,88 @@
+{
+  "date": "2026-07-16",
+  "durationMin": 50,
+  "summary": {
+    "ja": "{食|た}べ{物|もの}の{好|す}き{嫌|きら}いについて{話|はな}しました。{好|す}きです／{嫌|きら}いですと、{形容詞|けいようし}の{現在形|げんざいけい}を{練習|れんしゅう}しました。",
+    "en": "We talked about food likes and dislikes, practicing 好きです／嫌いです and present-tense adjectives."
+  },
+  "topics": ["{食|た}べ{物|もの}の{話|はなし}", "{好|す}き／{嫌|きら}い"],
+  "textbookRefs": ["げんき I · L5 · p.132–137"],
+  "mistakeCounts": { "particles": 2, "conjugation": 2, "vocabulary": 4 },
+  "mistakes": [
+    {
+      "said": "{私|わたし}は{寿司|すし}を{好|す}きです",
+      "corrected": "{私|わたし}は{寿司|すし}が{好|す}きです",
+      "why": "{好|す}き and {嫌|きら}い take が for the thing you like — it is grammatically an adjective, not a verb.",
+      "category": "particles",
+      "audio": null
+    },
+    {
+      "said": "この{料理|りょうり}は{辛|から}いくないです",
+      "corrected": "この{料理|りょうり}は{辛|から}くないです",
+      "why": "To negate an い-adjective, drop the い and add くない: {辛|から}い → {辛|から}くない. The い does not stay.",
+      "category": "conjugation",
+      "audio": null
+    },
+    {
+      "said": "{甘|あま}いのケーキ",
+      "corrected": "{甘|あま}いケーキ",
+      "why": "い-adjectives connect to a noun directly — の is only for な-adjectives' cousin, nouns ({木|き}のテーブル).",
+      "category": "conjugation",
+      "audio": null
+    }
+  ],
+  "grammar": [
+    {
+      "name": "{好|す}き（な）／きらい（な）",
+      "gloss": "like / dislike",
+      "status": "practiced",
+      "textbookExample": "ロバートさんは{日本語|にほんご}のクラスが{好|す}きです。",
+      "pageRef": "p.135",
+      "you": "{寿司|すし}が{好|す}きです／{納豆|なっとう}が{嫌|きら}いです",
+      "fixed": [
+        { "from": "{寿司|すし}を{好|す}きです", "to": "{寿司|すし}が{好|す}きです" }
+      ]
+    }
+  ],
+  "keywords": [
+    {
+      "word": "{好|この}み",
+      "meaning": "one's taste / preference",
+      "example": "{辛|から}い{料理|りょうり}は{私|わたし}の{好|この}みです。",
+      "audio": null
+    },
+    {
+      "word": "{苦手|にがて}",
+      "meaning": "not good with / dislike (softer than 嫌い)",
+      "example": "{納豆|なっとう}はちょっと{苦手|にがて}です。",
+      "audio": null
+    }
+  ],
+  "flashcards": [
+    { "front": "「{寿司|すし}（を／が）{好|す}きです」", "back": "{寿司|すし}が{好|す}きです — {好|す}きはがを{取|と}ります", "audio": null },
+    { "front": "{辛|から}い → negative?", "back": "{辛|から}くないです", "audio": null },
+    { "front": "'not good with ~' (softer than 嫌い)", "back": "{苦手|にがて}です", "audio": null }
+  ],
+  "quiz": [
+    {
+      "q": "「{犬|いぬ}＿＿{好|す}きです」",
+      "choices": ["を", "が", "に"],
+      "answer": 1,
+      "explain": "{好|す}き／{嫌|きら}いの{対象|たいしょう}にはがを{使|つか}います。"
+    }
+  ],
+  "metrics": {
+    "speedCharsPerMin": 65,
+    "talkSharePct": 35,
+    "connectivesPer100": 0.4,
+    "avgAnswerChars": 12
+  },
+  "focusNext": "{形容詞|けいようし}の{否定形|ひていけい}({辛|から}くない)をウォームアップで。{次|つぎ}は{過去形|かこけい}へ。",
+  "teacher": {
+    "discussed": "{食|た}べ{物|もの}の{好|す}き{嫌|きら}い。が{好|す}きですの{助詞|じょし}と、い{形容詞|けいようし}の{否定|ひてい}でミスが{出|で}る。",
+    "nextTasks": [
+      "い{形容詞|けいようし}の{否定|ひてい}ドリル",
+      "{過去形|かこけい}の{導入|どうにゅう}({寒|さむ}かったです)"
+    ]
+  }
+}

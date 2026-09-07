@@ -1,0 +1,11 @@
+{
+  "_comment": "生徒の一覧。token はURLの合言葉(推測されにくいランダムな文字列にする)。id は data/ 以下のフォルダ名。",
+  "students": [
+    {
+      "id": "demo",
+      "token": "demo",
+      "name": "Lisa",
+      "textbook": "げんき I"
+    }
+  ]
+}

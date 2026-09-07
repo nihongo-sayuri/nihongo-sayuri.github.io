@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>レッスンレポート — Sayuri 日本語教室</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="report.css">
+</head>
+<body>
+  <div class="app" id="app">
+    <aside class="sidebar" id="sidebar">
+      <div>
+        <div class="brand">SAYURI <span class="accent">日本語教室</span></div>
+        <div class="brand-sub" id="brand-sub">Lesson Report</div>
+      </div>
+      <nav id="nav" aria-label="Report sections"></nav>
+      <div class="sidebar-foot">
+        <button class="furigana-toggle" id="furigana-toggle" type="button">
+          <span>ふりがな</span><span class="state">ON</span>
+        </button>
+        <div class="updated" id="updated"></div>
+      </div>
+    </aside>
+    <main class="main" id="main">
+      <p style="color: var(--ink-55);">読み込み中… Loading…</p>
+    </main>
+  </div>
+  <div class="viz-tooltip" id="viz-tooltip" role="status" aria-hidden="true"></div>
+  <script src="report.js"></script>
+</body>
+</html>
