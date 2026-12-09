@@ -3,12 +3,206 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://nihongo-sayuri.com/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nihongo-sayuri.com/?lang=zh"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://nihongo-sayuri.com/?lang=ja"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nihongo-sayuri.com/?lang=en"/>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihongo-sayuri.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://nihongo-sayuri.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nihongo-sayuri.com/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihongo-sayuri.com/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://nihongo-sayuri.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nihongo-sayuri.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nihongo-sayuri.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nihongo-sayuri.com/vi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://nihongo-sayuri.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://nihongo-sayuri.com/th/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nihongo-sayuri.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://nihongo-sayuri.com/ms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihongo-sayuri.com/"/>
+  </url>
+  <url>
+    <loc>https://nihongo-sayuri.com/ja/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihongo-sayuri.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://nihongo-sayuri.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nihongo-sayuri.com/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihongo-sayuri.com/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://nihongo-sayuri.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nihongo-sayuri.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nihongo-sayuri.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nihongo-sayuri.com/vi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://nihongo-sayuri.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://nihongo-sayuri.com/th/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nihongo-sayuri.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://nihongo-sayuri.com/ms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihongo-sayuri.com/"/>
+  </url>
+  <url>
+    <loc>https://nihongo-sayuri.com/zh-tw/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihongo-sayuri.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://nihongo-sayuri.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nihongo-sayuri.com/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihongo-sayuri.com/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://nihongo-sayuri.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nihongo-sayuri.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nihongo-sayuri.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nihongo-sayuri.com/vi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://nihongo-sayuri.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://nihongo-sayuri.com/th/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nihongo-sayuri.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://nihongo-sayuri.com/ms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihongo-sayuri.com/"/>
+  </url>
+  <url>
+    <loc>https://nihongo-sayuri.com/zh-cn/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihongo-sayuri.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://nihongo-sayuri.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nihongo-sayuri.com/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihongo-sayuri.com/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://nihongo-sayuri.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nihongo-sayuri.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nihongo-sayuri.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nihongo-sayuri.com/vi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://nihongo-sayuri.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://nihongo-sayuri.com/th/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nihongo-sayuri.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://nihongo-sayuri.com/ms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihongo-sayuri.com/"/>
+  </url>
+  <url>
+    <loc>https://nihongo-sayuri.com/ko/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihongo-sayuri.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://nihongo-sayuri.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nihongo-sayuri.com/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihongo-sayuri.com/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://nihongo-sayuri.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nihongo-sayuri.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nihongo-sayuri.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nihongo-sayuri.com/vi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://nihongo-sayuri.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://nihongo-sayuri.com/th/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nihongo-sayuri.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://nihongo-sayuri.com/ms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihongo-sayuri.com/"/>
+  </url>
+  <url>
+    <loc>https://nihongo-sayuri.com/es/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihongo-sayuri.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://nihongo-sayuri.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nihongo-sayuri.com/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihongo-sayuri.com/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://nihongo-sayuri.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nihongo-sayuri.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nihongo-sayuri.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nihongo-sayuri.com/vi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://nihongo-sayuri.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://nihongo-sayuri.com/th/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nihongo-sayuri.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://nihongo-sayuri.com/ms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihongo-sayuri.com/"/>
+  </url>
+  <url>
+    <loc>https://nihongo-sayuri.com/pt/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihongo-sayuri.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://nihongo-sayuri.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nihongo-sayuri.com/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihongo-sayuri.com/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://nihongo-sayuri.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nihongo-sayuri.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nihongo-sayuri.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nihongo-sayuri.com/vi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://nihongo-sayuri.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://nihongo-sayuri.com/th/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nihongo-sayuri.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://nihongo-sayuri.com/ms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihongo-sayuri.com/"/>
+  </url>
+  <url>
+    <loc>https://nihongo-sayuri.com/vi/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihongo-sayuri.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://nihongo-sayuri.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nihongo-sayuri.com/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihongo-sayuri.com/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://nihongo-sayuri.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nihongo-sayuri.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nihongo-sayuri.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nihongo-sayuri.com/vi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://nihongo-sayuri.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://nihongo-sayuri.com/th/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nihongo-sayuri.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://nihongo-sayuri.com/ms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihongo-sayuri.com/"/>
+  </url>
+  <url>
+    <loc>https://nihongo-sayuri.com/id/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihongo-sayuri.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://nihongo-sayuri.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nihongo-sayuri.com/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihongo-sayuri.com/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://nihongo-sayuri.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nihongo-sayuri.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nihongo-sayuri.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nihongo-sayuri.com/vi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://nihongo-sayuri.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://nihongo-sayuri.com/th/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nihongo-sayuri.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://nihongo-sayuri.com/ms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihongo-sayuri.com/"/>
+  </url>
+  <url>
+    <loc>https://nihongo-sayuri.com/th/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihongo-sayuri.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://nihongo-sayuri.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nihongo-sayuri.com/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihongo-sayuri.com/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://nihongo-sayuri.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nihongo-sayuri.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nihongo-sayuri.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nihongo-sayuri.com/vi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://nihongo-sayuri.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://nihongo-sayuri.com/th/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nihongo-sayuri.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://nihongo-sayuri.com/ms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihongo-sayuri.com/"/>
+  </url>
+  <url>
+    <loc>https://nihongo-sayuri.com/ru/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihongo-sayuri.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://nihongo-sayuri.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nihongo-sayuri.com/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihongo-sayuri.com/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://nihongo-sayuri.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nihongo-sayuri.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nihongo-sayuri.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nihongo-sayuri.com/vi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://nihongo-sayuri.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://nihongo-sayuri.com/th/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nihongo-sayuri.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://nihongo-sayuri.com/ms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nihongo-sayuri.com/"/>
+  </url>
+  <url>
+    <loc>https://nihongo-sayuri.com/ms/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nihongo-sayuri.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://nihongo-sayuri.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://nihongo-sayuri.com/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://nihongo-sayuri.com/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://nihongo-sayuri.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://nihongo-sayuri.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://nihongo-sayuri.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nihongo-sayuri.com/vi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://nihongo-sayuri.com/id/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://nihongo-sayuri.com/th/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nihongo-sayuri.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://nihongo-sayuri.com/ms/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nihongo-sayuri.com/"/>
   </url>
 </urlset>

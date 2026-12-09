@@ -1,0 +1,13 @@
+{
+  "prices": {
+    "trial": "USD $18",
+    "regular": "USD $19",
+    "zoom": "USD $20",
+    "book": "USD $6.99"
+  },
+  "stats": {
+    "reviews": "311",
+    "students": "314",
+    "lessons": "4,294"
+  }
+}

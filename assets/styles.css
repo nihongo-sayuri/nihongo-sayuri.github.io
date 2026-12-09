@@ -102,6 +102,14 @@ html[lang="ja"] :is(.h2, .h3, .hero__lead, .closing__lead, .step__title, .assure
 }
 body { line-break: strict; }
 
+/* Korean breaks between words, not inside them. */
+html[lang="ko"] body { word-break: keep-all; }
+/* …but the quoted reviews are Chinese and Japanese, which break anywhere. */
+.review blockquote { word-break: normal; overflow-wrap: anywhere; }
+/* Thai stacks marks above and below the line and needs the room. */
+html[lang="th"] body { line-height: 1.95; }
+html[lang="th"] :is(.h2, .h3, .lesson__price) { line-height: 1.6; }
+
 .h2 {
   margin: 0 0 18px;
   font-weight: 700;
@@ -196,6 +204,7 @@ rt {
 }
 
 .btn__meta {
+  white-space: nowrap;
   font-size: 0.86em;
   font-weight: 500;
   opacity: 0.9;
@@ -278,27 +287,82 @@ rt {
 }
 .topnav a:hover { color: var(--sumi); }
 
-.langswitch {
+/* language menu: a globe, the current language, and a list of all twelve */
+.langmenu { position: relative; flex: none; }
+
+.langmenu summary {
   display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 28px 7px 10px;
   border: 1px solid var(--line);
   border-radius: 8px;
-  overflow: hidden;
+  list-style: none;
+  cursor: pointer;
+  position: relative;
+  font-size: 13.5px;
+  font-weight: 500;
+  line-height: 1.4;
+  white-space: nowrap;
+  color: var(--text);
+  background: var(--white);
+}
+.langmenu summary::-webkit-details-marker { display: none; }
+.langmenu summary:hover { border-color: var(--text-2); }
+
+/* chevron */
+.langmenu summary::after {
+  content: "";
+  position: absolute;
+  right: 11px;
+  top: 50%;
+  width: 6px;
+  height: 6px;
+  margin-top: -5px;
+  border-right: 1.5px solid var(--text-2);
+  border-bottom: 1.5px solid var(--text-2);
+  transform: rotate(45deg);
+}
+.langmenu[open] summary::after { margin-top: -1px; transform: rotate(225deg); }
+
+.langmenu__icon {
+  width: 16px;
+  height: 16px;
   flex: none;
+  fill: none;
+  stroke: var(--matcha);
+  stroke-width: 1.6;
 }
 
-.langswitch__btn {
-  appearance: none;
-  border: 0;
-  background: transparent;
-  color: var(--text-2);
-  font-family: var(--sans);
-  font-size: 12.5px;
-  font-weight: 500;
-  padding: 7px 11px;
-  cursor: pointer;
+.langmenu__list {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 70;
+  display: grid;
+  grid-template-columns: repeat(2, max-content);
+  gap: 2px 4px;
+  margin: 0;
+  padding: 8px;
+  list-style: none;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  box-shadow: 0 12px 32px rgba(61, 56, 51, 0.14);
 }
-.langswitch__btn:hover { color: var(--sumi); }
-.langswitch__btn[aria-pressed="true"] {
+
+.langmenu__list a {
+  display: block;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 14.5px;
+  line-height: 1.5;
+  white-space: nowrap;
+  text-decoration: none;
+  color: var(--text);
+}
+.langmenu__list a:hover { background: var(--kinari); }
+.langmenu__list a[aria-current="page"] {
   background: var(--matcha);
   color: var(--white);
   font-weight: 700;
@@ -1026,7 +1090,8 @@ html:not(.js) .lessons {
 
 /* ── responsive ───────────────────────────────────────────── */
 
-@media (max-width: 1080px) {
+/* Twelve languages means some long labels: the section links give way first. */
+@media (max-width: 1240px) {
   .topnav { display: none; }
 }
 
@@ -1076,6 +1141,8 @@ html:not(.js) .lessons {
 
   .hero__title { line-height: 1.6; }
   .hero__actions .btn { width: 100%; }
+  .btn { white-space: normal; text-align: center; text-wrap: balance; }
+  .btn--sm, .bookbar .btn { white-space: nowrap; }
 
   .band__inner { grid-template-columns: repeat(2, 1fr); row-gap: 22px; }
   .band__item:nth-child(odd) { padding-left: 0; border-left: 0; }
@@ -1111,7 +1178,7 @@ html:not(.js) .lessons {
 }
 
 @media (max-width: 400px) {
-  .langswitch__btn { padding: 7px 9px; font-size: 12px; }
+  .langmenu__list a { padding: 8px 10px; font-size: 14px; }
 }
 
 /* ── motion preferences ───────────────────────────────────── */

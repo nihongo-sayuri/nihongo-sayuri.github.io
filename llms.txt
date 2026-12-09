@@ -2,7 +2,22 @@
 
 > One-on-one online Japanese lessons with Sayuri, a certified native Japanese teacher from Fukuoka, Japan. Lessons cover complete beginners (hiragana) through JLPT N1, and grammar can be explained in Chinese or English. Lessons are booked and paid for on italki or Buy Me a Coffee. A trial lesson starts at USD $18.
 
-This site (https://nihongo-sayuri.com/) is a single landing page available in Traditional Chinese, Japanese and English. Add `?lang=zh`, `?lang=ja` or `?lang=en` to the URL to choose the language.
+This site (https://nihongo-sayuri.com/) is a single landing page, published in 12 languages. Each language has its own address:
+
+- [English](https://nihongo-sayuri.com/)
+- [日本語](https://nihongo-sayuri.com/ja/)
+- [繁體中文](https://nihongo-sayuri.com/zh-tw/)
+- [简体中文](https://nihongo-sayuri.com/zh-cn/)
+- [한국어](https://nihongo-sayuri.com/ko/)
+- [Español](https://nihongo-sayuri.com/es/)
+- [Português](https://nihongo-sayuri.com/pt/)
+- [Tiếng Việt](https://nihongo-sayuri.com/vi/)
+- [Bahasa Indonesia](https://nihongo-sayuri.com/id/)
+- [ไทย](https://nihongo-sayuri.com/th/)
+- [Русский](https://nihongo-sayuri.com/ru/)
+- [Bahasa Melayu](https://nihongo-sayuri.com/ms/)
+
+Lessons themselves are taught in Japanese, with explanations in English or Chinese when needed, whichever language the page is read in.
 
 Prices below are the starting rates in US dollars. The exact price, lesson length and any discount are whatever the booking platform shows at checkout.
 
