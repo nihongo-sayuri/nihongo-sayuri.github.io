@@ -10,8 +10,8 @@ no framework, no dependencies.
 
 | Where | What | Price |
 | --- | --- | --- |
-| [italki](https://www.italki.com/ja/teacher/8512356?lv=1) | Trial lesson | USD $13+ |
-| [italki](https://www.italki.com/ja/teacher/8512356?lv=1) | Conversation / Grammar / Kanji / JLPT | USD $15+ |
+| [italki](https://www.italki.com/ja/teacher/8512356?lv=1) | Trial lesson | USD $18+ |
+| [italki](https://www.italki.com/ja/teacher/8512356?lv=1) | Conversation / Grammar / Kanji / JLPT | USD $19+ |
 | [Buy Me a Coffee](https://buymeacoffee.com/nihongosayuri/e/527226) | 30-minute Zoom lesson | USD $20 |
 | [Buy Me a Coffee](https://buymeacoffee.com/nihongosayuri/e/561932) | JLPT N5 Kanji Practice Book (PDF) | USD $6.99 |
 
@@ -22,15 +22,37 @@ index.html          all page markup; 繁體中文 is the copy that ships in the 
 assets/styles.css   design tokens at the top, then sections in page order
 assets/main.js      the ja / zh / en dictionary and the language switcher
 assets/img/         brand art, taken from blog.nihongo-sayuri.com
+llms.txt            plain-text summary of the site for AI assistants
+sitemap.xml         one URL, with its three language alternates
+robots.txt          allows everything, points to the sitemap
 ```
 
-## Brand
+## Design
 
-The page deliberately matches [blog.nihongo-sayuri.com](https://blog.nihongo-sayuri.com/)
-and [study.nihongo-sayuri.com](https://study.nihongo-sayuri.com/): coral `#E16070`
-on white and soft pink, Poppins headings over Inter body, pill buttons, rounded
-cards, and the same kimono illustration. If the blog's accent colour ever changes,
-change `--sakura` in `assets/styles.css` to match.
+The page has one job: get a visitor to book a lesson. Three rules hold it together.
+
+The palette is 和色 (traditional Japanese colours), kept light. The tokens are at
+the top of `assets/styles.css`.
+
+1. **生成り kinari and white are the paper, 墨 sumi `#3D3833` is the ink** — a warm
+   charcoal, not black or navy.
+2. **紅 beni `#CC4059` means "book"** — buttons, the selected lesson, the furigana.
+   Nothing decorative is beni, so the next step is always the brightest thing on
+   screen. It passes WCAG AA under white text.
+3. **抹茶 matcha `#4F7B56` is for small marks that are not buttons** — ticks, step
+   numbers, labels. It picks up the green of the hero photo and keeps the page
+   from reading as all-pink.
+4. **Japanese you will learn is set in Klee One** (the textbook hand); the
+   interface is set in DM Sans / Noto Sans.
+
+What pushes toward a booking:
+
+- a booking button in the top bar on desktop, and a fixed bar at the bottom on phones
+  (hidden while the hero or closing buttons are on screen)
+- the hero photo: Sayuri herself, mid-lesson at her laptop (`assets/img/sayuri-lesson-*`; `sayuri-og.jpg` is the link-preview crop)
+- the lesson picker: choose a goal, see one lesson, one price, one button
+- the three reassurances under it (pay through the platform, reschedule, beginners OK)
+- italki links open in the visitor's language (`ITALKI_LOCALE` in `assets/main.js`)
 
 ## Sections that only some audiences see
 
@@ -47,7 +69,10 @@ text, edit all three languages for that key — and, if you are changing the Chi
 edit the same string in `index.html` too, since that is what search engines and
 no-JS visitors see.
 
-Prices appear in `index.html` only (they are not translated).
+Prices live in `PRICES` at the top of `assets/main.js`; every element with a
+`data-price` attribute shows the matching value. When a price changes, change it
+there, in `llms.txt`, and in the JSON-LD block in the `<head>` of `index.html`.
+The review counts (311 / 314) appear in `index.html`, `assets/main.js` and `llms.txt`.
 
 ## The furigana language switch
 
@@ -85,5 +110,4 @@ Pushing to `main` publishes to GitHub Pages automatically.
 ## To do
 
 - Add YouTube / Instagram / Threads links to the footer.
-- Add student testimonials, once there are a few worth quoting.
-- Swap the illustration for a photo of Sayuri if one is ever preferred.
+- Give each language its own URL (`/ja/`, `/en/`) so search engines index all three.

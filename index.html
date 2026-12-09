@@ -4,16 +4,51 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sayuri 日文課 | 一對一線上日語教學</title>
-<meta name="description" content="來自福岡的日語教師 Sayuri。一對一線上日文課、JLPT N5–N1 對策、會話與漢字練習。可用中文、英文、日文授課，體驗課 USD $13 起。">
+<meta name="description" content="來自福岡的日語教師 Sayuri。一對一線上日文課、JLPT N5–N1 對策、會話與漢字練習。可用中文、英文、日文授課，體驗課 USD $18 起。">
+<link rel="canonical" href="https://nihongo-sayuri.com/">
+<link rel="alternate" hreflang="zh-Hant" href="https://nihongo-sayuri.com/?lang=zh">
+<link rel="alternate" hreflang="ja" href="https://nihongo-sayuri.com/?lang=ja">
+<link rel="alternate" hreflang="en" href="https://nihongo-sayuri.com/?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://nihongo-sayuri.com/">
 <meta property="og:title" content="Sayuri 日文課 | 一對一線上日語教學">
-<meta property="og:description" content="來自福岡的日語教師 Sayuri。一對一線上日文課、JLPT 對策、會話與漢字練習。體驗課 USD $13 起。">
+<meta property="og:description" content="來自福岡的日語教師 Sayuri。一對一線上日文課、JLPT 對策、會話與漢字練習。體驗課 USD $18 起。">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#E16070">
+<meta property="og:url" content="https://nihongo-sayuri.com/">
+<meta property="og:image" content="https://nihongo-sayuri.com/assets/img/sayuri-og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FAF6EE">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Inter:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Klee+One:wght@400;600&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/styles.css">
 <link rel="icon" href="assets/img/sayuri-avatar.png">
+
+<!-- Structured data for search engines and AI assistants. Keep the prices in
+     step with PRICES in assets/main.js and with llms.txt. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Sayuri",
+  "jobTitle": "Japanese language teacher",
+  "url": "https://nihongo-sayuri.com/",
+  "image": "https://nihongo-sayuri.com/assets/img/sayuri-lesson-1280.jpg",
+  "homeLocation": { "@type": "Place", "name": "Fukuoka, Japan" },
+  "knowsLanguage": ["ja", "zh", "en"],
+  "sameAs": [
+    "https://www.italki.com/en/teacher/8512356",
+    "https://buymeacoffee.com/nihongosayuri",
+    "https://blog.nihongo-sayuri.com/",
+    "https://study.nihongo-sayuri.com/"
+  ],
+  "makesOffer": [
+    { "@type": "Offer", "name": "Trial Japanese lesson (one-on-one, online, italki)", "price": "18", "priceCurrency": "USD", "url": "https://www.italki.com/en/teacher/8512356" },
+    { "@type": "Offer", "name": "Conversation, grammar, kanji and JLPT N5–N1 lessons (one-on-one, online, italki)", "price": "19", "priceCurrency": "USD", "url": "https://www.italki.com/en/teacher/8512356" },
+    { "@type": "Offer", "name": "Single 30-minute Zoom lesson", "price": "20", "priceCurrency": "USD", "url": "https://buymeacoffee.com/nihongosayuri/e/527226" },
+    { "@type": "Offer", "name": "JLPT N5 Kanji Practice Book (PDF)", "price": "6.99", "priceCurrency": "USD", "url": "https://buymeacoffee.com/nihongosayuri/e/561932" }
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -22,7 +57,7 @@
 <header class="topbar">
   <div class="wrap topbar__inner">
     <a class="brand" href="#top">
-      <img class="brand__avatar" src="assets/img/sayuri-avatar.png" alt="" width="36" height="36">
+      <img class="brand__avatar" src="assets/img/sayuri-avatar.png" alt="" width="34" height="34">
       <span class="brand__name">Sayuri<span class="brand__sub" data-i18n="brand.sub">日本語教室</span></span>
     </a>
 
@@ -30,7 +65,6 @@
       <a href="#about" data-i18n="nav.about">老師</a>
       <a href="#reviews" data-i18n="nav.reviews">評價</a>
       <a href="#lessons" data-i18n="nav.lessons">課程</a>
-      <a href="#book" data-i18n="nav.book" data-lang-hide="zh">練習本</a>
       <a href="#how" data-i18n="nav.how">預約方式</a>
       <a href="#faq" data-i18n="nav.faq">常見問題</a>
     </nav>
@@ -40,6 +74,11 @@
       <button type="button" class="langswitch__btn" data-lang="ja" aria-pressed="false">日本語</button>
       <button type="button" class="langswitch__btn" data-lang="en" aria-pressed="false">EN</button>
     </div>
+
+    <a class="btn btn--primary btn--sm topbar__cta" data-italki href="https://www.italki.com/zh-tw/teacher/8512356?lv=1" target="_blank" rel="noopener">
+      <span data-i18n="top.cta">預約體驗課</span>
+      <span class="btn__meta" data-price="trial">USD $18</span>
+    </a>
   </div>
 </header>
 
@@ -51,258 +90,247 @@
     <div class="wrap hero__inner">
 
       <div class="hero__copy">
+        <p class="hero__who" data-i18n="hero.eyebrow">福岡出身・日語教師 Sayuri</p>
 
-      <p class="hero__eyebrow" data-i18n="hero.eyebrow">福岡出身・日本語教師 Sayuri</p>
+        <h1 class="hero__title">
+          <span class="hero__unit"><ruby>日本語<rt data-rt-ja="にほんご" data-rt-zh="日文" data-rt-en="Japanese"><span class="rt-gloss">日文</span></rt></ruby><span class="hero__kana">を、</span></span><span class="hero__unit"><ruby>楽<rt data-rt-ja="たの" data-rt-zh="開心" data-rt-en="joy"><span class="rt-gloss">開心</span></rt></ruby><span class="hero__kana">しく。</span></span>
+        </h1>
 
-      <h1 class="hero__title">
-        <span class="hero__unit"><ruby>日本語<rt data-rt-ja="にほんご" data-rt-zh="日文" data-rt-en="Japanese"><span class="rt-gloss">日文</span></rt></ruby><span class="hero__kana">を、</span></span><span class="hero__unit"><ruby>楽<rt data-rt-ja="たの" data-rt-zh="開心" data-rt-en="joy"><span class="rt-gloss">開心</span></rt></ruby><span class="hero__kana">しく。</span></span>
-      </h1>
+        <p class="hero__lead" data-i18n="hero.lead"><span class="phrase">學日文本來就該是件開心的事。</span><span class="phrase">一對一線上課，</span><span class="phrase">從五十音到 JLPT N1，</span><span class="phrase">用你聽得懂的語言</span><span class="phrase">把日文講清楚。</span></p>
 
-      <p class="hero__lead" data-i18n="hero.lead">學日文本來就該是件開心的事。一對一線上課，從五十音到 JLPT N1，用你聽得懂的語言把日文講清楚。</p>
+        <div class="hero__actions" id="hero-actions">
+          <a class="btn btn--primary btn--lg" data-italki href="https://www.italki.com/zh-tw/teacher/8512356?lv=1" target="_blank" rel="noopener">
+            <span data-i18n="hero.cta1">預約 italki 體驗課</span>
+            <span class="btn__meta" data-price="trial">USD $18</span>
+          </a>
+<a class="textlink hero__alt" href="https://buymeacoffee.com/nihongosayuri/e/527226" target="_blank" rel="noopener">
+            <span data-i18n="hero.cta2">30 分鐘 Zoom 單堂課</span>
+            <span class="textlink__meta" data-price="zoom">USD $20</span>
+          </a>
+        </div>
 
-      <div class="hero__actions">
-        <a class="btn btn--primary" href="https://www.italki.com/ja/teacher/8512356?lv=1" target="_blank" rel="noopener">
-          <span data-i18n="hero.cta1">預約 italki 體驗課</span>
-          <span class="btn__meta">USD $13</span>
-        </a>
-        <a class="btn btn--ghost" href="https://buymeacoffee.com/nihongosayuri/e/527226" target="_blank" rel="noopener">
-          <span data-i18n="hero.cta2">30 分鐘 Zoom 單堂課</span>
-          <span class="btn__meta">USD $20</span>
-        </a>
+        <p class="hero__proof">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <b>5.0</b>
+          <a href="#reviews" data-i18n="hero.proof">italki 上 311 則學生評價</a>
+        </p>
       </div>
 
-      </div><!-- /.hero__copy -->
-
-      <figure class="hero__figure">
-        <img class="hero__img" src="assets/img/sayuri-mascot.png" alt="" width="613" height="900">
+      <!-- Sayuri herself, mid-lesson. A real photo does more for a booking
+           than any illustration: people book a person. -->
+      <figure class="call">
+        <div class="call__frame">
+          <picture>
+            <source type="image/webp" srcset="assets/img/sayuri-lesson-720.webp 720w, assets/img/sayuri-lesson-1280.webp 1280w" sizes="(max-width: 900px) 92vw, 540px">
+            <img class="call__photo" src="assets/img/sayuri-lesson-1280.jpg" srcset="assets/img/sayuri-lesson-720.jpg 720w, assets/img/sayuri-lesson-1280.jpg 1280w" sizes="(max-width: 900px) 92vw, 540px" width="1280" height="960" alt="Sayuri 老師對著筆電上線上日文課" data-i18n-alt="hero.photo.alt" fetchpriority="high">
+          </picture>
+          <p class="call__tag"><b>Sayuri</b><span data-i18n="hero.tag">一對一線上課</span></p>
+        </div>
+        <figcaption class="call__langs">
+          <span data-i18n="hero.langs">上課說明語言</span>
+          <b>中文 / English / 日本語</b>
+        </figcaption>
       </figure>
-
-      <dl class="stats">
-        <div class="stats__item">
-          <dt data-i18n="stat.years.label">教學年資</dt>
-          <dd class="stats__num">5<span class="stats__unit" data-i18n="stat.years.unit">年+</span></dd>
-        </div>
-        <div class="stats__item">
-          <dt data-i18n="stat.lessons.label">線上授課堂數</dt>
-          <dd class="stats__num">3,800<span class="stats__unit">+</span></dd>
-        </div>
-        <div class="stats__item">
-          <dt data-i18n="stat.learners.label">追蹤學習者</dt>
-          <dd class="stats__num">65,000<span class="stats__unit">+</span></dd>
-        </div>
-      </dl>
 
     </div>
   </section>
 
+  <!-- ── PROOF BAND ─────────────────────────────────────────── -->
+  <section class="band" aria-label="Numbers">
+    <dl class="wrap band__inner">
+      <div class="band__item">
+        <dd>5.0</dd>
+        <dt data-i18n="band.rating">italki 平均評價</dt>
+      </div>
+      <div class="band__item">
+        <dd>4,294</dd>
+        <dt data-i18n="stat.lessons.label">italki 授課堂數</dt>
+      </div>
+      <div class="band__item">
+        <dd>5<small data-i18n="stat.years.unit">年+</small></dd>
+        <dt data-i18n="stat.years.label">教學年資</dt>
+      </div>
+      <div class="band__item">
+        <dd>100<small>%</small></dd>
+        <dt data-i18n="reviews.stat.attendance">出席率</dt>
+      </div>
+    </dl>
+  </section>
+
   <!-- ── ABOUT ──────────────────────────────────────────────── -->
-  <section class="section section--about" id="about">
+  <section class="section" id="about">
     <div class="wrap about">
       <div class="about__intro">
-        <p class="eyebrow" data-i18n="about.eyebrow">關於老師</p>
         <h2 class="h2" data-i18n="about.title">日文母語，但知道你卡在哪裡</h2>
         <p class="body" data-i18n="about.body1">我是 Sayuri，來自日本福岡的日語教師。上課時可以用中文或英文說明，所以就算你完全零基礎，也不會有「聽不懂老師在解釋什麼」的狀況。</p>
-        <p class="body" data-i18n="about.body2">五年多來累積了三千八百堂以上的線上課，最常聽到學生說的是「文法書看得懂，但講不出來」。我的課會把重點放在讓你真的開得了口。</p>
+        <p class="body" data-i18n="about.body2">五年多來累積了四千兩百堂以上的線上課，最常聽到學生說的是「文法書看得懂，但講不出來」。我的課會把重點放在讓你真的開得了口。</p>
       </div>
 
-      <div class="card card--creds">
-        <ul class="creds">
-          <li data-i18n="cred.1">日本語教育能力檢定測驗　合格</li>
-          <li data-i18n="cred.2">日本語教師養成講座 420 小時　修了</li>
-          <li data-i18n="cred.3">日文母語（福岡出身）</li>
-          <li data-i18n="cred.4">可用中文・英文輔助說明</li>
-        </ul>
-      </div>
+      <ul class="creds">
+        <li data-i18n="cred.1">日本語教育能力檢定測驗　合格</li>
+        <li data-i18n="cred.2">日本語教師養成講座 420 小時　修了</li>
+        <li data-i18n="cred.3">日文母語（福岡出身）</li>
+        <li data-i18n="cred.4">可用中文・英文輔助說明</li>
+      </ul>
     </div>
   </section>
 
   <!-- ── REVIEWS ────────────────────────────────────────────────
        Quoted verbatim from the public italki profile. Do not edit the
        quotes — replace them with newer ones instead. -->
-  <section class="section section--tint" id="reviews">
+  <section class="section section--kinari" id="reviews">
     <div class="wrap">
-      <p class="eyebrow" data-i18n="reviews.eyebrow">學生評價</p>
-      <h2 class="h2" data-i18n="reviews.title">299 則評價，平均 5.0</h2>
-
-      <div class="rating">
-        <p class="rating__score">5.0<span class="rating__stars" aria-hidden="true">★★★★★</span></p>
-        <dl class="rating__meta">
-          <div><dt data-i18n="reviews.stat.reviews">italki 評價數</dt><dd>299</dd></div>
-          <div><dt data-i18n="reviews.stat.students">累計學生</dt><dd>305</dd></div>
+      <div class="reviews__head">
+        <h2 class="h2" data-i18n="reviews.title">311 則評價，平均 5.0</h2>
+        <dl class="rating">
+          <div><dt data-i18n="reviews.stat.reviews">italki 評價數</dt><dd>311</dd></div>
+          <div><dt data-i18n="reviews.stat.students">累計學生</dt><dd>314</dd></div>
           <div><dt data-i18n="reviews.stat.attendance">出席率</dt><dd>100%</dd></div>
         </dl>
       </div>
 
       <ul class="reviews">
-        <li class="card card--review">
+        <li class="review review--lead">
           <blockquote lang="zh-Hant">Sayuri老師教得很仔細，很淺顯易懂，很多問題Sayuri老師一講我就懂了，抵過上網找答案100次。我問什麼問題都會細心解答跟寫課程筆記。也很鼓勵我多講一點日文！⋯⋯噢對了，Sayuri老師還可以用英文教日文喔，我們都用英文討論的。</blockquote>
-          <p class="review__by">Joy<span class="review__meta">6 <span data-i18n="reviews.lessons">堂課</span> ・ 2026.08.06</span></p>
+          <p class="review__by">Joy<span class="review__meta">6 <span data-i18n="reviews.lessons">堂課</span>　2026.08.06</span></p>
         </li>
-        <li class="card card--review">
+        <li class="review">
           <blockquote lang="zh-Hant">Sayuri老師的課就是一級棒，不來上課你會虧到！每次一小時總是時光飛速，咻的一下就結束了，因為上課很開心，也修正或學到很多日文觀念。反正就是來上，不虧！</blockquote>
-          <p class="review__by">Joy<span class="review__meta">6 <span data-i18n="reviews.lessons">堂課</span> ・ 2026.08.11</span></p>
+          <p class="review__by">Joy<span class="review__meta">6 <span data-i18n="reviews.lessons">堂課</span>　2026.08.11</span></p>
         </li>
-        <li class="card card--review">
+        <li class="review">
           <blockquote lang="ja">今日は失恋した友達の話しをしました🥹 恋愛は難しいですね‥‥「恋愛脳」という言葉は中国と日本でニュアンスが全然違っていて、とても面白かったです！</blockquote>
-          <p class="review__by">kou<span class="review__meta">37 <span data-i18n="reviews.lessons">堂課</span> ・ 2026.07.12</span></p>
+          <p class="review__by">kou<span class="review__meta">37 <span data-i18n="reviews.lessons">堂課</span>　2026.07.12</span></p>
         </li>
       </ul>
 
-      <p class="note">
-        <a class="card__link" href="https://www.italki.com/en/teacher/8512356/japanese" target="_blank" rel="noopener" data-i18n="reviews.more">在 italki 看全部 299 則評價 →</a>
-      </p>
+      <div class="cta-row">
+        <a class="btn btn--primary" data-italki href="https://www.italki.com/zh-tw/teacher/8512356?lv=1" target="_blank" rel="noopener">
+          <span data-i18n="closing.cta">預約體驗課</span>
+          <span class="btn__meta" data-price="trial">USD $18</span>
+        </a>
+        <a class="textlink" data-italki href="https://www.italki.com/zh-tw/teacher/8512356?lv=1" target="_blank" rel="noopener" data-i18n="reviews.more">在 italki 看全部 311 則評價</a>
+      </div>
     </div>
   </section>
 
-  <!-- ── LESSONS ────────────────────────────────────────────── -->
-  <section class="section section--lessons" id="lessons">
+  <!-- ── LESSONS ────────────────────────────────────────────────
+       With JS the goal list on the left works as tabs and one lesson shows
+       at a time. Without JS the goal list is hidden and all six show. -->
+  <section class="section" id="lessons">
     <div class="wrap">
-      <p class="eyebrow" data-i18n="lessons.eyebrow">課程方案</p>
-      <h2 class="h2" data-i18n="lessons.title">選一個最接近你現在需求的</h2>
-      <p class="body body--wide" data-i18n="lessons.lead">全部都是一對一線上課，內容可以依你的程度和目標調整。第一次上課建議先從體驗課開始。</p>
+      <h2 class="h2" data-i18n="lessons.title">你想用日文做什麼？</h2>
+      <p class="body body--wide" data-i18n="lessons.lead">選一個最接近你現在狀況的，我會推薦適合的課。全部都是一對一線上課，內容依你的程度和目標調整。</p>
 
-      <ul class="lessons">
+      <div class="picker">
+        <div class="goals" role="tablist" aria-orientation="vertical">
+          <button type="button" class="goal" role="tab" id="goal-trial" aria-controls="lesson-trial" aria-selected="true" data-i18n="goal.trial">還不確定從哪裡開始</button>
+          <button type="button" class="goal" role="tab" id="goal-conv" aria-controls="lesson-conv" aria-selected="false" tabindex="-1" data-i18n="goal.conv">想開口說日文</button>
+          <button type="button" class="goal" role="tab" id="goal-gram" aria-controls="lesson-gram" aria-selected="false" tabindex="-1" data-i18n="goal.gram">想把文法打穩</button>
+          <button type="button" class="goal" role="tab" id="goal-jlpt" aria-controls="lesson-jlpt" aria-selected="false" tabindex="-1" data-i18n="goal.jlpt">要考 JLPT</button>
+          <button type="button" class="goal" role="tab" id="goal-kanji" aria-controls="lesson-kanji" aria-selected="false" tabindex="-1" data-i18n="goal.kanji">想搞定漢字</button>
+          <button type="button" class="goal" role="tab" id="goal-bmc" aria-controls="lesson-bmc" aria-selected="false" tabindex="-1" data-i18n="goal.bmc">不註冊，先上一堂看看</button>
+        </div>
 
-        <li class="card card--lesson card--featured">
-          <p class="card__flag" data-i18n="lesson.trial.flag">先從這裡開始</p>
-          <h3 class="card__title">
-            <ruby>体験<rt>たいけん</rt></ruby>レッスン
-            <span class="card__title-sub" data-i18n="lesson.trial.name">體驗課</span>
-          </h3>
-          <p class="card__price">USD $13<span class="card__price-unit" data-i18n="price.from">起</span></p>
-          <p class="card__body" data-i18n="lesson.trial.body">先聊聊你的程度、學日文的目的，還有時間安排。上完會給你一個具體的下一步建議。</p>
-          <a class="card__link" href="https://www.italki.com/ja/teacher/8512356?lv=1" target="_blank" rel="noopener" data-i18n="lesson.book">在 italki 預約 →</a>
+        <div class="lessons">
+
+          <article class="lesson" id="lesson-trial" role="tabpanel" aria-labelledby="goal-trial">
+            <p class="lesson__flag" data-i18n="lesson.trial.flag">先從這裡開始</p>
+            <h3 class="lesson__title"><ruby>体験<rt>たいけん</rt></ruby>レッスン</h3>
+            <p class="lesson__name" data-i18n="lesson.trial.name">體驗課</p>
+            <p class="lesson__price"><span data-price="trial">USD $18</span><span class="lesson__unit" data-i18n="price.from">起</span></p>
+            <p class="lesson__body" data-i18n="lesson.trial.body">先聊聊你的程度、學日文的目的，還有時間安排。上完會給你一個具體的下一步建議。</p>
+            <a class="btn btn--primary" data-italki href="https://www.italki.com/zh-tw/teacher/8512356?lv=1" target="_blank" rel="noopener" data-i18n="lesson.book">在 italki 預約這堂課</a>
+          </article>
+
+          <article class="lesson" id="lesson-conv" role="tabpanel" aria-labelledby="goal-conv">
+            <h3 class="lesson__title"><ruby>会話<rt>かいわ</rt></ruby><ruby>練習<rt>れんしゅう</rt></ruby></h3>
+            <p class="lesson__name" data-i18n="lesson.conv.name">會話・口說練習</p>
+            <p class="lesson__price"><span data-price="regular">USD $19</span><span class="lesson__unit" data-i18n="price.from">起</span></p>
+            <p class="lesson__body" data-i18n="lesson.conv.body">整堂課以說為主。我會記下你講錯或講不出來的地方，下課後整理給你，而不是在你講到一半時打斷。</p>
+            <a class="btn btn--primary" data-italki href="https://www.italki.com/zh-tw/teacher/8512356?lv=1" target="_blank" rel="noopener" data-i18n="lesson.book">在 italki 預約這堂課</a>
+          </article>
+
+          <article class="lesson" id="lesson-gram" role="tabpanel" aria-labelledby="goal-gram">
+            <h3 class="lesson__title"><ruby>文法<rt>ぶんぽう</rt></ruby>クラス</h3>
+            <p class="lesson__name" data-i18n="lesson.gram.name">文法課（初級〜中級）</p>
+            <p class="lesson__price"><span data-price="regular">USD $19</span><span class="lesson__unit" data-i18n="price.from">起</span></p>
+            <p class="lesson__body" data-i18n="lesson.gram.body">從五十音、動詞變化到て形、敬語。用中文或英文把規則講清楚，再用日文練到會用。</p>
+            <a class="btn btn--primary" data-italki href="https://www.italki.com/zh-tw/teacher/8512356?lv=1" target="_blank" rel="noopener" data-i18n="lesson.book">在 italki 預約這堂課</a>
+          </article>
+
+          <article class="lesson" id="lesson-jlpt" role="tabpanel" aria-labelledby="goal-jlpt">
+            <h3 class="lesson__title">JLPT <ruby>対策<rt>たいさく</rt></ruby></h3>
+            <p class="lesson__name" data-i18n="lesson.jlpt.name">JLPT 檢定班 N5–N1</p>
+            <p class="lesson__price"><span data-price="regular">USD $19</span><span class="lesson__unit" data-i18n="price.from">起</span></p>
+            <p class="lesson__body" data-i18n="lesson.jlpt.body">依考試日期倒推進度，文字語彙、文法、讀解、聽解分項補強，搭配歷屆題型練習。預約時告訴我你要考的級數。</p>
+            <a class="btn btn--primary" data-italki href="https://www.italki.com/zh-tw/teacher/8512356?lv=1" target="_blank" rel="noopener" data-i18n="lesson.book">在 italki 預約這堂課</a>
+          </article>
+
+          <article class="lesson" id="lesson-kanji" role="tabpanel" aria-labelledby="goal-kanji">
+            <h3 class="lesson__title"><ruby>漢字<rt>かんじ</rt></ruby><ruby>練習<rt>れんしゅう</rt></ruby></h3>
+            <p class="lesson__name" data-i18n="lesson.kanji.name">漢字練習</p>
+            <p class="lesson__price"><span data-price="regular">USD $19</span><span class="lesson__unit" data-i18n="price.from">起</span></p>
+            <p class="lesson__body" data-i18n="lesson.kanji.body">中文母語者的漢字優勢很大，但音讀訓讀和日文特有的用法要另外練。這堂課專門處理這塊。</p>
+            <a class="btn btn--primary" data-italki href="https://www.italki.com/zh-tw/teacher/8512356?lv=1" target="_blank" rel="noopener" data-i18n="lesson.book">在 italki 預約這堂課</a>
+          </article>
+
+          <article class="lesson" id="lesson-bmc" role="tabpanel" aria-labelledby="goal-bmc">
+            <h3 class="lesson__title">30<ruby>分<rt>ぷん</rt></ruby>レッスン</h3>
+            <p class="lesson__name" data-i18n="lesson.bmc.name">30 分鐘單堂課（Zoom）</p>
+            <p class="lesson__price"><span data-price="zoom">USD $20</span></p>
+            <p class="lesson__body" data-i18n="lesson.bmc.body">不想開 italki 帳號的話，可以走這個。直接線上結帳，我再跟你約時間並寄 Zoom 連結。</p>
+            <a class="btn btn--primary" href="https://buymeacoffee.com/nihongosayuri/e/527226" target="_blank" rel="noopener" data-i18n="lesson.book.bmc">在 Buy Me a Coffee 購買這堂課</a>
+          </article>
+
+        </div>
+      </div>
+
+      <ul class="assure">
+        <li>
+          <h3 data-i18n="assure.1.title">付款都走平台</h3>
+          <p data-i18n="assure.1.body">在 italki 或 Buy Me a Coffee 上結帳，不經過老師個人收款。</p>
         </li>
-
-        <li class="card card--lesson">
-          <h3 class="card__title">
-            <ruby>会話<rt>かいわ</rt></ruby><ruby>練習<rt>れんしゅう</rt></ruby>
-            <span class="card__title-sub" data-i18n="lesson.conv.name">會話・口說練習</span>
-          </h3>
-          <p class="card__price">USD $15<span class="card__price-unit" data-i18n="price.from">起</span></p>
-          <p class="card__body" data-i18n="lesson.conv.body">整堂課以說為主。我會記下你講錯或講不出來的地方，下課後整理給你，而不是在你講到一半時打斷。</p>
-          <a class="card__link" href="https://www.italki.com/ja/teacher/8512356?lv=1" target="_blank" rel="noopener" data-i18n="lesson.book">在 italki 預約 →</a>
+        <li>
+          <h3 data-i18n="assure.2.title">可以改時間</h3>
+          <p data-i18n="assure.2.body">臨時有事請盡早告訴我，依 italki 平台規定改期。</p>
         </li>
-
-        <li class="card card--lesson">
-          <h3 class="card__title">
-            <ruby>文法<rt>ぶんぽう</rt></ruby>クラス
-            <span class="card__title-sub" data-i18n="lesson.gram.name">文法課（初級〜中級）</span>
-          </h3>
-          <p class="card__price">USD $15<span class="card__price-unit" data-i18n="price.from">起</span></p>
-          <p class="card__body" data-i18n="lesson.gram.body">從五十音、動詞變化到て形、敬語。用中文或英文把規則講清楚，再用日文練到會用。</p>
-          <a class="card__link" href="https://www.italki.com/ja/teacher/8512356?lv=1" target="_blank" rel="noopener" data-i18n="lesson.book">在 italki 預約 →</a>
+        <li>
+          <h3 data-i18n="assure.3.title">零基礎也可以</h3>
+          <p data-i18n="assure.3.body">文法用中文或英文說明，從五十音開始也沒問題。</p>
         </li>
-
-        <li class="card card--lesson">
-          <h3 class="card__title">
-            <ruby>漢字<rt>かんじ</rt></ruby><ruby>練習<rt>れんしゅう</rt></ruby>
-            <span class="card__title-sub" data-i18n="lesson.kanji.name">漢字練習</span>
-          </h3>
-          <p class="card__price">USD $15<span class="card__price-unit" data-i18n="price.from">起</span></p>
-          <p class="card__body" data-i18n="lesson.kanji.body">中文母語者的漢字優勢很大，但音讀訓讀和日文特有的用法要另外練。這堂課專門處理這塊。</p>
-          <a class="card__link" href="https://www.italki.com/ja/teacher/8512356?lv=1" target="_blank" rel="noopener" data-i18n="lesson.book">在 italki 預約 →</a>
-        </li>
-
-        <li class="card card--lesson">
-          <h3 class="card__title">
-            JLPT <ruby>対策<rt>たいさく</rt></ruby>
-            <span class="card__title-sub" data-i18n="lesson.jlpt.name">JLPT 檢定班 N5–N1</span>
-          </h3>
-          <p class="card__price">USD $15<span class="card__price-unit" data-i18n="price.from">起</span></p>
-          <p class="card__body" data-i18n="lesson.jlpt.body">依考試日期倒推進度，文字語彙、文法、讀解、聽解分項補強，搭配歷屆題型練習。預約時告訴我你要考的級數。</p>
-          <a class="card__link" href="https://www.italki.com/ja/teacher/8512356?lv=1" target="_blank" rel="noopener" data-i18n="lesson.book">在 italki 預約 →</a>
-        </li>
-
-        <li class="card card--lesson">
-          <h3 class="card__title">
-            30<ruby>分<rt>ぷん</rt></ruby>レッスン (Zoom)
-            <span class="card__title-sub" data-i18n="lesson.bmc.name">30 分鐘單堂課</span>
-          </h3>
-          <p class="card__price">USD $20</p>
-          <p class="card__body" data-i18n="lesson.bmc.body">不想開 italki 帳號的話，可以走這個。直接線上結帳，我再跟你約時間並寄 Zoom 連結。</p>
-          <a class="card__link" href="https://buymeacoffee.com/nihongosayuri/e/527226" target="_blank" rel="noopener" data-i18n="lesson.book.bmc">用 Buy Me a Coffee 預約 →</a>
-        </li>
-
       </ul>
 
       <p class="note" data-i18n="lessons.note">價格為 italki 頁面標示之起始價（美元），實際金額、課程長度與優惠以平台頁面為準。</p>
     </div>
   </section>
 
-  <!-- ── KANJI PRACTICE BOOK ────────────────────────────────── -->
-  <!-- Hidden for Chinese readers: they already read kanji, so an N5 kanji
-       workbook is not something this audience needs. -->
-  <section class="section section--tint" id="book" data-lang-hide="zh">
-    <div class="wrap book">
-
-      <figure class="book__visual">
-        <div class="book__grid" aria-hidden="true">
-          <span class="book__cell">日</span>
-          <span class="book__cell">本</span>
-          <span class="book__cell">語</span>
-          <span class="book__cell">山</span>
-          <span class="book__cell book__cell--ghost">川</span>
-          <span class="book__cell book__cell--ghost">田</span>
-          <span class="book__cell book__cell--ghost">人</span>
-          <span class="book__cell book__cell--ghost">口</span>
-          <span class="book__cell book__cell--ghost">火</span>
-        </div>
-      </figure>
-
-      <div class="book__copy">
-        <p class="book__badge" data-i18n="book.badge">PDF 電子書</p>
-        <h2 class="h2" data-i18n="book.title">JLPT N5 漢字練習本</h2>
-        <p class="body" data-i18n="book.lead">N5 範圍的 121 個漢字，一格一格慢慢寫。下載後自己印，同一頁想寫幾次就寫幾次 —— 漢字是靠手記住的，不是靠看。</p>
-
-        <ul class="book__specs">
-          <li><b>121</b> <span data-i18n="book.spec.kanji">個 N5 漢字</span></li>
-          <li><b>279</b> <span data-i18n="book.spec.pages">頁</span></li>
-          <li data-i18n="book.spec.format">PDF ・ 下載後可重複列印</li>
-        </ul>
-
-        <div class="book__actions">
-          <span class="book__price">USD $6.99</span>
-          <a class="btn btn--primary" href="https://buymeacoffee.com/nihongosayuri/e/561932" target="_blank" rel="noopener">
-            <span data-i18n="book.cta">下載練習本</span>
-          </a>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
   <!-- ── HOW TO BOOK ────────────────────────────────────────── -->
-  <section class="section section--how" id="how">
+  <section class="section section--kinari" id="how">
     <div class="wrap">
-      <p class="eyebrow" data-i18n="how.eyebrow">預約方式</p>
       <h2 class="h2" data-i18n="how.title">四個步驟，第一堂課就能上</h2>
 
       <ol class="steps">
         <li class="step">
-          <span class="step__num">01</span>
           <h3 class="step__title" data-i18n="how.1.title">選平台</h3>
           <p class="step__body" data-i18n="how.1.body">長期上課選 italki（課程種類多、有點數與套餐）；只想先上一堂看看，選 Buy Me a Coffee 的 30 分鐘課。</p>
         </li>
         <li class="step">
-          <span class="step__num">02</span>
           <h3 class="step__title" data-i18n="how.2.title">挑時段</h3>
           <p class="step__body" data-i18n="how.2.body">在 italki 我的課表上直接點可預約的時段送出申請。Buy Me a Coffee 則是結帳後我們再約時間。</p>
         </li>
         <li class="step">
-          <span class="step__num">03</span>
           <h3 class="step__title" data-i18n="how.3.title">告訴我你的程度</h3>
           <p class="step__body" data-i18n="how.3.body">預約時留一段訊息：學多久了、用過什麼教材、想加強什麼。我會照這些先準備好第一堂的內容。</p>
         </li>
         <li class="step">
-          <span class="step__num">04</span>
           <h3 class="step__title" data-i18n="how.4.title">上課</h3>
           <p class="step__body" data-i18n="how.4.body">用 italki Classroom 或 Zoom。課後我會把當天的重點、單字和你講錯的地方整理成筆記給你。</p>
         </li>
       </ol>
 
-      <div class="how__cta">
-        <a class="btn btn--primary" href="https://www.italki.com/ja/teacher/8512356?lv=1" target="_blank" rel="noopener">
+      <div class="cta-row">
+        <a class="btn btn--primary" data-italki href="https://www.italki.com/zh-tw/teacher/8512356?lv=1" target="_blank" rel="noopener">
           <span data-i18n="how.cta1">前往 italki 課表</span>
         </a>
         <a class="btn btn--ghost" href="https://buymeacoffee.com/nihongosayuri/e/527226" target="_blank" rel="noopener">
@@ -313,9 +341,8 @@
   </section>
 
   <!-- ── FAQ ────────────────────────────────────────────────── -->
-  <section class="section section--faq" id="faq">
-    <div class="wrap">
-      <p class="eyebrow" data-i18n="faq.eyebrow">常見問題</p>
+  <section class="section" id="faq">
+    <div class="wrap faqwrap">
       <h2 class="h2" data-i18n="faq.title">上課前你可能想知道的事</h2>
 
       <div class="faq">
@@ -347,17 +374,50 @@
     </div>
   </section>
 
+  <!-- ── KANJI PRACTICE BOOK ────────────────────────────────── -->
+  <!-- Hidden for Chinese readers: they already read kanji, so an N5 kanji
+       workbook is not something this audience needs. -->
+  <section class="section section--book" id="book" data-lang-hide="zh">
+    <div class="wrap book">
+      <div class="book__grid" aria-hidden="true">
+        <span class="book__cell">日</span>
+        <span class="book__cell">本</span>
+        <span class="book__cell">語</span>
+        <span class="book__cell book__cell--ghost">日</span>
+        <span class="book__cell book__cell--ghost">本</span>
+        <span class="book__cell book__cell--ghost">語</span>
+      </div>
+
+      <div class="book__copy">
+        <h2 class="h3" data-i18n="book.title">JLPT N5 漢字練習本</h2>
+        <p class="book__lead" data-i18n="book.lead">N5 範圍的 121 個漢字，一格一格慢慢寫。下載後自己印，同一頁想寫幾次就寫幾次 —— 漢字是靠手記住的，不是靠看。</p>
+        <p class="book__specs"><b>121</b> <span data-i18n="book.spec.kanji">個 N5 漢字</span>　<b>279</b> <span data-i18n="book.spec.pages">頁</span>　<span data-i18n="book.spec.format">PDF ・ 下載後可重複列印</span></p>
+      </div>
+
+      <a class="btn btn--ghost book__cta" href="https://buymeacoffee.com/nihongosayuri/e/561932" target="_blank" rel="noopener">
+        <span data-i18n="book.cta">下載練習本</span>
+        <span class="btn__meta" data-price="book">USD $6.99</span>
+      </a>
+    </div>
+  </section>
+
   <!-- ── CLOSING CTA ────────────────────────────────────────── -->
-  <section class="closing">
+  <section class="closing" id="closing">
     <div class="wrap closing__inner">
       <p class="closing__ja">
-        <ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>勉強<rt>べんきょう</rt></ruby>をしましょう。
+        <span class="phrase"><ruby>一緒<rt>いっしょ</rt></ruby>に</span><span class="phrase"><ruby>日本語<rt>にほんご</rt></ruby>の</span><span class="phrase"><ruby>勉強<rt>べんきょう</rt></ruby>を</span><span class="phrase">しましょう。</span>
       </p>
       <p class="closing__lead" data-i18n="closing.lead">一起開心地學日文吧。先從一堂體驗課開始就好。</p>
-      <a class="btn btn--primary btn--lg" href="https://www.italki.com/ja/teacher/8512356?lv=1" target="_blank" rel="noopener">
-        <span data-i18n="closing.cta">預約體驗課</span>
-        <span class="btn__meta">USD $13</span>
-      </a>
+      <div class="closing__actions">
+        <a class="btn btn--primary btn--lg" data-italki href="https://www.italki.com/zh-tw/teacher/8512356?lv=1" target="_blank" rel="noopener">
+          <span data-i18n="closing.cta">預約體驗課</span>
+          <span class="btn__meta" data-price="trial">USD $18</span>
+        </a>
+        <a class="btn btn--ghost btn--lg" href="https://buymeacoffee.com/nihongosayuri/e/527226" target="_blank" rel="noopener">
+          <span data-i18n="hero.cta2">30 分鐘 Zoom 單堂課</span>
+          <span class="btn__meta" data-price="zoom">USD $20</span>
+        </a>
+      </div>
     </div>
   </section>
 
@@ -367,14 +427,23 @@
   <div class="wrap footer__inner">
     <p class="footer__name">Sayuri<span class="footer__sub" data-i18n="brand.sub">日本語教室</span></p>
     <nav class="footer__links" aria-label="Booking and content links">
-      <a href="https://www.italki.com/ja/teacher/8512356?lv=1" target="_blank" rel="noopener">italki</a>
+      <a data-italki href="https://www.italki.com/zh-tw/teacher/8512356?lv=1" target="_blank" rel="noopener">italki</a>
       <a href="https://buymeacoffee.com/nihongosayuri" target="_blank" rel="noopener">Buy Me a Coffee</a>
-      <a href="https://blog.nihongo-sayuri.com/" target="_blank" rel="noopener">Blog ・ Podcast</a>
+      <a href="https://blog.nihongo-sayuri.com/" target="_blank" rel="noopener">Blog / Podcast</a>
       <a href="https://study.nihongo-sayuri.com/" target="_blank" rel="noopener">にほんごタイム</a>
     </nav>
     <p class="footer__note" data-i18n="footer.note">價格與課程資訊以各平台頁面為準。</p>
   </div>
 </footer>
+
+<!-- Phone-only booking bar. main.js shows it once the hero buttons scroll away. -->
+<div class="bookbar" id="bookbar" hidden>
+  <p class="bookbar__text">
+    <b><span data-i18n="bar.label">體驗課</span> <span data-price="trial">USD $18</span></b>
+    <span><span class="stars" aria-hidden="true">★</span> 5.0 <span data-i18n="bar.proof">（311 則評價）</span></span>
+  </p>
+  <a class="btn btn--primary" data-italki href="https://www.italki.com/zh-tw/teacher/8512356?lv=1" target="_blank" rel="noopener" data-i18n="bar.cta">預約</a>
+</div>
 
 <script src="assets/main.js"></script>
 </body>

@@ -1,4 +1,4 @@
-/* Sayuri 日本語教室 — trilingual switcher.
+/* Sayuri 日本語教室 — language switcher, prices, lesson picker, booking bar.
    The hero furigana doubles as the language switch: the ruby line above
    「日本語を、楽しく。」 shows the Japanese reading, the Chinese gloss, or the
    English gloss depending on the active language. */
@@ -9,6 +9,36 @@
   document.documentElement.classList.add('js');
 
   var HTML_LANG = { zh: 'zh-Hant', ja: 'ja', en: 'en' };
+
+  /* Prices, in one place. Every element with data-price="<key>" shows the
+     matching value. If you change one, change it in llms.txt and in the
+     JSON-LD block at the top of index.html too. */
+  var PRICES = {
+    trial:   'USD $18',
+    regular: 'USD $19',
+    zoom:    'USD $20',
+    book:    'USD $6.99'
+  };
+
+  /* italki speaks the visitor's language if the link asks it to. Every
+     <a data-italki> is pointed at the profile in the active language. */
+  var ITALKI_LOCALE = { zh: 'zh-tw', ja: 'ja', en: 'en' };
+  /* A '¦' in a string marks where a line may break. Japanese and Chinese have
+     no spaces, so headings use it to keep a phrase from being split in two. */
+  function setText(el, text) {
+    if (text.indexOf('¦') === -1) { el.textContent = text; return; }
+    el.textContent = '';
+    text.split('¦').forEach(function (part) {
+      var span = document.createElement('span');
+      span.className = 'phrase';
+      span.textContent = part;
+      el.appendChild(span);
+    });
+  }
+
+  function italkiUrl(lang) {
+    return 'https://www.italki.com/' + ITALKI_LOCALE[lang] + '/teacher/8512356?lv=1';
+  }
 
   var TITLE = {
     zh: 'Sayuri 日文課 | 一對一線上日語教學',
@@ -29,39 +59,39 @@
       'nav.faq': '常見問題',
 
       'hero.eyebrow': '福岡出身・日語教師 Sayuri',
-      'hero.lead': '學日文本來就該是件開心的事。一對一線上課，從五十音到 JLPT N1，用你聽得懂的語言把日文講清楚。',
+      'hero.lead': '學日文本來就該是件開心的事。¦一對一線上課，¦從五十音到 JLPT N1，¦用你聽得懂的語言¦把日文講清楚。',
       'hero.cta1': '預約 italki 體驗課',
       'hero.cta2': '30 分鐘 Zoom 單堂課',
 
       'stat.years.label': '教學年資',
       'stat.years.unit': '年+',
-      'stat.lessons.label': '線上授課堂數',
+      'stat.lessons.label': 'italki 授課堂數',
       'stat.learners.label': '追蹤學習者',
 
       'about.eyebrow': '關於老師',
       'about.title': '日文母語，但知道你卡在哪裡',
       'about.body1': '我是 Sayuri，來自日本福岡的日語教師。上課時可以用中文或英文說明，所以就算你完全零基礎，也不會有「聽不懂老師在解釋什麼」的狀況。',
-      'about.body2': '五年多來累積了三千八百堂以上的線上課，最常聽到學生說的是「文法書看得懂，但講不出來」。我的課會把重點放在讓你真的開得了口。',
+      'about.body2': '五年多來累積了四千兩百堂以上的線上課，最常聽到學生說的是「文法書看得懂，但講不出來」。我的課會把重點放在讓你真的開得了口。',
       'cred.1': '日本語教育能力檢定測驗　合格',
       'cred.2': '日本語教師養成講座 420 小時　修了',
       'cred.3': '日文母語（福岡出身）',
       'cred.4': '可用中文・英文輔助說明',
 
       'reviews.eyebrow': '學生評價',
-      'reviews.title': '299 則評價，平均 5.0',
+      'reviews.title': '311 則評價，平均 5.0',
       'reviews.stat.reviews': 'italki 評價數',
       'reviews.stat.students': '累計學生',
       'reviews.stat.attendance': '出席率',
       'reviews.lessons': '堂課',
-      'reviews.more': '在 italki 看全部 299 則評價 →',
+      'reviews.more': '在 italki 看全部 311 則評價',
       'nav.reviews': '評價',
 
       'lessons.eyebrow': '課程方案',
-      'lessons.title': '選一個最接近你現在需求的',
-      'lessons.lead': '全部都是一對一線上課，內容可以依你的程度和目標調整。第一次上課建議先從體驗課開始。',
+      'lessons.title': '你想用日文做什麼？',
+      'lessons.lead': '選一個最接近你現在狀況的，我會推薦適合的課。全部都是一對一線上課，內容依你的程度和目標調整。',
       'price.from': '起',
-      'lesson.book': '在 italki 預約 →',
-      'lesson.book.bmc': '用 Buy Me a Coffee 預約 →',
+      'lesson.book': '在 italki 預約這堂課',
+      'lesson.book.bmc': '在 Buy Me a Coffee 購買這堂課',
       'lesson.trial.flag': '先從這裡開始',
       'lesson.trial.name': '體驗課',
       'lesson.trial.body': '先聊聊你的程度、學日文的目的，還有時間安排。上完會給你一個具體的下一步建議。',
@@ -73,7 +103,7 @@
       'lesson.kanji.body': '中文母語者的漢字優勢很大，但音讀訓讀和日文特有的用法要另外練。這堂課專門處理這塊。',
       'lesson.jlpt.name': 'JLPT 檢定班 N5–N1',
       'lesson.jlpt.body': '依考試日期倒推進度，文字語彙、文法、讀解、聽解分項補強，搭配歷屆題型練習。預約時告訴我你要考的級數。',
-      'lesson.bmc.name': '30 分鐘單堂課',
+      'lesson.bmc.name': '30 分鐘單堂課（Zoom）',
       'lesson.bmc.body': '不想開 italki 帳號的話，可以走這個。直接線上結帳，我再跟你約時間並寄 Zoom 連結。',
       'lessons.note': '價格為 italki 頁面標示之起始價（美元），實際金額、課程長度與優惠以平台頁面為準。',
 
@@ -115,7 +145,29 @@
 
       'closing.lead': '一起開心地學日文吧。先從一堂體驗課開始就好。',
       'closing.cta': '預約體驗課',
-      'footer.note': '價格與課程資訊以各平台頁面為準。'
+      'footer.note': '價格與課程資訊以各平台頁面為準。',
+
+      'top.cta': '預約體驗課',
+      'hero.proof': 'italki 上 311 則學生評價',
+      'hero.tag': '一對一線上課',
+      'hero.langs': '上課說明語言',
+      'hero.photo.alt': 'Sayuri 老師對著筆電上線上日文課',
+      'band.rating': 'italki 平均評價',
+      'goal.trial': '還不確定從哪裡開始',
+      'goal.conv': '想開口說日文',
+      'goal.gram': '想把文法打穩',
+      'goal.jlpt': '要考 JLPT',
+      'goal.kanji': '想搞定漢字',
+      'goal.bmc': '不註冊，先上一堂看看',
+      'assure.1.title': '付款都走平台',
+      'assure.1.body': '在 italki 或 Buy Me a Coffee 上結帳，不經過老師個人收款。',
+      'assure.2.title': '可以改時間',
+      'assure.2.body': '臨時有事請盡早告訴我，依 italki 平台規定改期。',
+      'assure.3.title': '零基礎也可以',
+      'assure.3.body': '文法用中文或英文說明，從五十音開始也沒問題。',
+      'bar.label': '體驗課',
+      'bar.proof': '（311 則評價）',
+      'bar.cta': '預約'
     },
 
     /* ── 日本語 ─────────────────────────────────────────── */
@@ -129,39 +181,39 @@
       'nav.faq': 'よくある質問',
 
       'hero.eyebrow': '福岡出身・日本語教師 Sayuri',
-      'hero.lead': '日本語の勉強は、本来たのしいものです。ひらがなから JLPT N1 まで、マンツーマンのオンラインレッスンで、わかる言葉で説明します。',
+      'hero.lead': '日本語の勉強は、¦本来たのしいものです。¦ひらがなから JLPT N1 まで、¦マンツーマンの¦オンラインレッスンで、¦わかる言葉で¦説明します。',
       'hero.cta1': 'italki 体験レッスンを予約',
       'hero.cta2': '30分の Zoom レッスン',
 
       'stat.years.label': '指導歴',
       'stat.years.unit': '年以上',
-      'stat.lessons.label': 'オンライン授業数',
+      'stat.lessons.label': 'italki 総レッスン数',
       'stat.learners.label': '学習者フォロワー',
 
       'about.eyebrow': '講師について',
-      'about.title': '日本語ネイティブ、でもつまずく場所を知っています',
+      'about.title': '日本語ネイティブ、¦でも¦つまずく場所を¦知っています',
       'about.body1': '福岡出身の日本語教師、さゆりです。文法の説明は中国語や英語でもできるので、はじめての方でも「先生の説明がわからない」ということがありません。',
-      'about.body2': '5年以上で3,800回を超えるオンラインレッスンをしてきました。いちばん多い相談は「教科書は読めるけど話せない」。だからレッスンでは、話せるようになることを中心にしています。',
+      'about.body2': '5年以上で4,200回を超えるオンラインレッスンをしてきました。いちばん多い相談は「教科書は読めるけど話せない」。だからレッスンでは、話せるようになることを中心にしています。',
       'cred.1': '日本語教育能力検定試験　合格',
       'cred.2': '日本語教師養成講座 420時間　修了',
       'cred.3': '日本語ネイティブ（福岡出身）',
       'cred.4': '中国語・英語での補助説明が可能',
 
       'reviews.eyebrow': '受講生の声',
-      'reviews.title': 'レビュー299件、平均5.0',
+      'reviews.title': 'レビュー311件、¦平均5.0',
       'reviews.stat.reviews': 'italki レビュー',
       'reviews.stat.students': '受講生',
       'reviews.stat.attendance': '出席率',
       'reviews.lessons': 'レッスン',
-      'reviews.more': 'italki で299件すべてのレビューを見る →',
+      'reviews.more': 'italki で311件すべてのレビューを見る',
       'nav.reviews': 'レビュー',
 
       'lessons.eyebrow': 'レッスン',
-      'lessons.title': '今のあなたに近いものを選んでください',
-      'lessons.lead': 'すべてマンツーマンのオンラインレッスンです。レベルと目標に合わせて内容を調整します。はじめての方は体験レッスンからどうぞ。',
+      'lessons.title': '日本語で、¦何をしたいですか？',
+      'lessons.lead': '今の自分にいちばん近いものを選んでください。合うレッスンをご案内します。すべてマンツーマンのオンラインレッスンで、内容はレベルと目標に合わせて調整します。',
       'price.from': '〜',
-      'lesson.book': 'italki で予約する →',
-      'lesson.book.bmc': 'Buy Me a Coffee で予約する →',
+      'lesson.book': 'italki でこのレッスンを予約',
+      'lesson.book.bmc': 'Buy Me a Coffee でこのレッスンを購入',
       'lesson.trial.flag': 'まずはここから',
       'lesson.trial.name': '体験レッスン',
       'lesson.trial.body': '今のレベル、日本語を勉強する目的、レッスンの頻度などを一緒に話します。終わったら次の一歩を具体的に提案します。',
@@ -173,7 +225,7 @@
       'lesson.kanji.body': '漢字圏の学習者は有利ですが、音読み・訓読みや日本語独特の使い方は別に練習が必要です。そこを集中的に扱います。',
       'lesson.jlpt.name': 'JLPT 対策 N5〜N1',
       'lesson.jlpt.body': '試験日から逆算して進めます。文字語彙・文法・読解・聴解を分けて補強し、過去問形式の練習も行います。予約時に受験級をお知らせください。',
-      'lesson.bmc.name': '30分の単発レッスン',
+      'lesson.bmc.name': '30分の単発レッスン（Zoom）',
       'lesson.bmc.body': 'italki のアカウントを作らずに受けたい方向けです。オンラインで決済したあと、日時を決めて Zoom のリンクをお送りします。',
       'lessons.note': '価格は italki に表示されている開始価格（米ドル）です。実際の金額・レッスン時間・割引は各プラットフォームのページをご確認ください。',
 
@@ -186,7 +238,7 @@
       'book.cta': '練習帳をダウンロード',
 
       'how.eyebrow': '予約方法',
-      'how.title': '4ステップで、最初のレッスンまで',
+      'how.title': '4ステップで、¦最初のレッスンまで',
       'how.1.title': 'プラットフォームを選ぶ',
       'how.1.body': '継続して学ぶなら italki（レッスンの種類が多く、クレジットとパッケージがあります）。まず1回だけ試すなら Buy Me a Coffee の30分レッスンを。',
       'how.2.title': '時間を選ぶ',
@@ -199,7 +251,7 @@
       'how.cta2': '30分レッスンを購入する',
 
       'faq.eyebrow': 'よくある質問',
-      'faq.title': 'レッスンの前に知っておきたいこと',
+      'faq.title': 'レッスンの前に¦知っておきたいこと',
       'faq.1.q': '完全な初心者でも大丈夫ですか？',
       'faq.1.a': '大丈夫です。ひらがな・カタカナから始めます。初回で目標を確認して、無理のない進め方を決めます。',
       'faq.2.q': '中国語や英語も話せますか？',
@@ -213,9 +265,31 @@
       'faq.6.q': '日程変更やキャンセルはできますか？',
       'faq.6.a': 'できます。できるだけ早くご連絡ください。変更・キャンセルは italki の規定に従います。Buy Me a Coffee の単発レッスンは直接ご相談ください。',
 
-      'closing.lead': '一緒に、たのしく日本語を。まずは体験レッスンからで大丈夫です。',
+      'closing.lead': '一緒に、¦たのしく日本語を。¦まずは¦体験レッスンからで¦大丈夫です。',
       'closing.cta': '体験レッスンを予約',
-      'footer.note': '価格とレッスン情報は各プラットフォームのページが最新です。'
+      'footer.note': '価格とレッスン情報は各プラットフォームのページが最新です。',
+
+      'top.cta': '体験レッスンを予約',
+      'hero.proof': 'italki の受講生レビュー 311件',
+      'hero.tag': 'マンツーマン・オンライン',
+      'hero.langs': '説明に使える言語',
+      'hero.photo.alt': 'ノートパソコンでオンラインレッスンをする Sayuri',
+      'band.rating': 'italki 平均評価',
+      'goal.trial': '何から始めるか相談したい',
+      'goal.conv': '話せるようになりたい',
+      'goal.gram': '文法を基礎から固めたい',
+      'goal.jlpt': 'JLPT に合格したい',
+      'goal.kanji': '漢字を身につけたい',
+      'goal.bmc': '登録なしで1回だけ受けたい',
+      'assure.1.title': '支払いはプラットフォームで',
+      'assure.1.body': 'italki か Buy Me a Coffee で決済します。個人間の送金はありません。',
+      'assure.2.title': '日程は変更できます',
+      'assure.2.body': '予定が変わったら早めにご連絡ください。italki の規定に沿って変更します。',
+      'assure.3.title': '初心者でも大丈夫',
+      'assure.3.body': '文法は中国語か英語でも説明します。ひらがなからでも始められます。',
+      'bar.label': '体験レッスン',
+      'bar.proof': '（レビュー311件）',
+      'bar.cta': '予約する'
     },
 
     /* ── English ────────────────────────────────────────── */
@@ -235,33 +309,33 @@
 
       'stat.years.label': 'Years teaching',
       'stat.years.unit': 'yrs+',
-      'stat.lessons.label': 'Online lessons taught',
+      'stat.lessons.label': 'Lessons taught on italki',
       'stat.learners.label': 'Learners following along',
 
       'about.eyebrow': 'About the teacher',
       'about.title': 'A native speaker who knows where you get stuck',
       'about.body1': "I'm Sayuri, a certified Japanese teacher from Fukuoka. I can explain grammar in English or Chinese, so even as a complete beginner you won't be sitting through explanations you can't follow.",
-      'about.body2': 'Over five years I have taught more than 3,800 online lessons. The thing I hear most is "I understand the textbook but I can\'t say anything." My lessons are built around getting you talking.',
+      'about.body2': 'Over five years I have taught more than 4,200 online lessons. The thing I hear most is "I understand the textbook but I can\'t say anything." My lessons are built around getting you talking.',
       'cred.1': 'Passed the Japanese Language Teaching Competency Test',
       'cred.2': 'Completed the 420-hour teacher training course',
       'cred.3': 'Native Japanese speaker (Fukuoka)',
       'cred.4': 'Explanations available in English and Chinese',
 
       'reviews.eyebrow': 'Student reviews',
-      'reviews.title': '299 reviews, averaging 5.0',
+      'reviews.title': '311 reviews, averaging 5.0',
       'reviews.stat.reviews': 'italki reviews',
       'reviews.stat.students': 'Students taught',
       'reviews.stat.attendance': 'Attendance',
       'reviews.lessons': 'lessons',
-      'reviews.more': 'Read all 299 reviews on italki →',
+      'reviews.more': 'Read all 311 reviews on italki',
       'nav.reviews': 'Reviews',
 
       'lessons.eyebrow': 'Lessons',
-      'lessons.title': 'Pick the one closest to where you are now',
-      'lessons.lead': 'Every lesson is one-on-one and online, and the content adapts to your level and your goal. If this is your first lesson, start with the trial.',
+      'lessons.title': 'What do you want from Japanese?',
+      'lessons.lead': 'Pick whichever is closest to you and I\'ll point you to the right lesson. Every lesson is one-on-one and online, and adapts to your level and your goal.',
       'price.from': 'and up',
-      'lesson.book': 'Book on italki →',
-      'lesson.book.bmc': 'Book on Buy Me a Coffee →',
+      'lesson.book': 'Book this lesson on italki',
+      'lesson.book.bmc': 'Buy this lesson on Buy Me a Coffee',
       'lesson.trial.flag': 'Start here',
       'lesson.trial.name': 'Trial lesson',
       'lesson.trial.body': "We'll talk through your level, why you're learning Japanese, and how often you can study. You'll leave with a concrete next step.",
@@ -273,7 +347,7 @@
       'lesson.kanji.body': "Kanji rewards steady work: on'yomi and kun'yomi readings, look-alike characters, and the meanings Japanese uses differently from Chinese. This lesson is only that.",
       'lesson.jlpt.name': 'JLPT prep, N5 to N1',
       'lesson.jlpt.body': 'We work backwards from your exam date, strengthening vocabulary, grammar, reading and listening separately, with practice in the real question formats. Tell me your level when you book.',
-      'lesson.bmc.name': 'Single 30-minute lesson',
+      'lesson.bmc.name': 'Single 30-minute lesson (Zoom)',
       'lesson.bmc.body': "For anyone who'd rather not set up an italki account. Pay online, then we agree on a time and I send you a Zoom link.",
       'lessons.note': 'Prices are the starting rates shown on italki, in USD. The exact amount, lesson length and any discounts are whatever the platform page says.',
 
@@ -315,7 +389,29 @@
 
       'closing.lead': "Let's enjoy learning Japanese together. One trial lesson is enough to start.",
       'closing.cta': 'Book a trial lesson',
-      'footer.note': 'Prices and lesson details are whatever the platform pages say.'
+      'footer.note': 'Prices and lesson details are whatever the platform pages say.',
+
+      'top.cta': 'Book a trial',
+      'hero.proof': 'from 311 student reviews on italki',
+      'hero.tag': 'One-on-one, online',
+      'hero.langs': 'Explanations in',
+      'hero.photo.alt': 'Sayuri teaching an online Japanese lesson on her laptop',
+      'band.rating': 'Average italki rating',
+      'goal.trial': 'I\'m not sure where to start',
+      'goal.conv': 'I want to speak',
+      'goal.gram': 'I want solid grammar',
+      'goal.jlpt': 'I\'m taking the JLPT',
+      'goal.kanji': 'I want to get kanji down',
+      'goal.bmc': 'One lesson, no sign-up',
+      'assure.1.title': 'You pay through the platform',
+      'assure.1.body': 'Checkout happens on italki or Buy Me a Coffee. You never pay me directly.',
+      'assure.2.title': 'You can reschedule',
+      'assure.2.body': 'Plans change. Tell me early and we move the lesson under italki\'s policy.',
+      'assure.3.title': 'Beginners are welcome',
+      'assure.3.body': 'Grammar is explained in English or Chinese, and we can start from hiragana.',
+      'bar.label': 'Trial lesson',
+      'bar.proof': '(311 reviews)',
+      'bar.cta': 'Book'
     }
   };
 
@@ -323,6 +419,12 @@
   var rubies   = document.querySelectorAll('[data-rt-ja]');
   var buttons  = document.querySelectorAll('.langswitch__btn');
   var hideable = document.querySelectorAll('[data-lang-hide]');
+  var italki   = document.querySelectorAll('a[data-italki]');
+
+  document.querySelectorAll('[data-price]').forEach(function (el) {
+    var price = PRICES[el.dataset.price];
+    if (price) el.textContent = price;
+  });
 
   function detect() {
     var fromQuery = new URLSearchParams(location.search).get('lang');
@@ -344,7 +446,12 @@
 
     nodes.forEach(function (el) {
       var text = dict[el.dataset.i18n];
-      if (text) el.textContent = text;
+      if (text) setText(el, text);
+    });
+
+    document.querySelectorAll('[data-i18n-alt]').forEach(function (img) {
+      var alt = dict[img.dataset.i18nAlt];
+      if (alt) img.alt = alt;
     });
 
     rubies.forEach(function (rt) {
@@ -369,6 +476,8 @@
       el.hidden = el.dataset.langHide.split(/\s+/).indexOf(lang) !== -1;
     });
 
+    italki.forEach(function (a) { a.href = italkiUrl(lang); });
+
     buttons.forEach(function (btn) {
       btn.setAttribute('aria-pressed', String(btn.dataset.lang === lang));
     });
@@ -384,4 +493,50 @@
   });
 
   apply(detect());
+
+  /* ── Lesson picker: the goals are tabs, one lesson shows at a time ── */
+
+  var goals = Array.prototype.slice.call(document.querySelectorAll('.goal'));
+
+  function pick(goal, focus) {
+    goals.forEach(function (g) {
+      var on = g === goal;
+      g.setAttribute('aria-selected', String(on));
+      g.tabIndex = on ? 0 : -1;
+      document.getElementById(g.getAttribute('aria-controls')).hidden = !on;
+    });
+    if (focus) goal.focus();
+  }
+
+  goals.forEach(function (goal, i) {
+    goal.addEventListener('click', function () { pick(goal); });
+    goal.addEventListener('keydown', function (e) {
+      var step = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key];
+      if (!step) return;
+      e.preventDefault();
+      pick(goals[(i + step + goals.length) % goals.length], true);
+    });
+  });
+
+  if (goals.length) pick(goals[0]);
+
+  /* ── Phone booking bar: on screen only while no other booking button is ── */
+
+  var bar = document.getElementById('bookbar');
+  var watched = [document.getElementById('hero-actions'), document.getElementById('closing')];
+
+  if (bar && 'IntersectionObserver' in window) {
+    var inView = new Set();
+    var seen = false;
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) inView.add(entry.target);
+        else inView.delete(entry.target);
+      });
+      seen = true;
+      bar.hidden = inView.size > 0;
+    });
+    watched.forEach(function (el) { if (el) io.observe(el); });
+    if (!seen) bar.hidden = true;
+  }
 })();

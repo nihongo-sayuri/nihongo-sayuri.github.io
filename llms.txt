@@ -1,0 +1,52 @@
+# Sayuri 日本語教室 (Japanese with Sayuri)
+
+> One-on-one online Japanese lessons with Sayuri, a certified native Japanese teacher from Fukuoka, Japan. Lessons cover complete beginners (hiragana) through JLPT N1, and grammar can be explained in Chinese or English. Lessons are booked and paid for on italki or Buy Me a Coffee. A trial lesson starts at USD $18.
+
+This site (https://nihongo-sayuri.com/) is a single landing page available in Traditional Chinese, Japanese and English. Add `?lang=zh`, `?lang=ja` or `?lang=en` to the URL to choose the language.
+
+Prices below are the starting rates in US dollars. The exact price, lesson length and any discount are whatever the booking platform shows at checkout.
+
+## About the teacher
+
+- Name: Sayuri
+- From: Fukuoka, Japan. Native Japanese speaker
+- Teaching languages: Japanese, with explanations in Chinese or English when needed
+- Qualifications: passed the Japanese Language Teaching Competency Test (日本語教育能力検定試験); completed the 420-hour Japanese teacher training course (日本語教師養成講座 420時間)
+- Experience: more than 5 years of teaching, 4,294 lessons taught on italki
+- italki record: 5.0 average rating from 311 reviews, 314 students, 100% attendance
+- Teaching focus: getting students to actually speak. Mistakes and missing expressions are noted during the lesson and sent as written notes afterwards, rather than interrupting mid-sentence
+
+## Lessons
+
+All lessons are one-on-one and online, and are adapted to the student's level and goal.
+
+- [Trial lesson (体験レッスン)](https://www.italki.com/en/teacher/8512356): from USD $18. Talk through level, goals and schedule; the student leaves with a concrete next step. The recommended first lesson
+- [Conversation practice (会話練習)](https://www.italki.com/en/teacher/8512356): from USD $19. Speaking for the whole lesson, with corrections sent afterwards
+- [Grammar, beginner to intermediate (文法クラス)](https://www.italki.com/en/teacher/8512356): from USD $19. Hiragana and verb conjugation through te-form and keigo
+- [Kanji practice (漢字練習)](https://www.italki.com/en/teacher/8512356): from USD $19. On'yomi and kun'yomi readings and Japanese-specific usage
+- [JLPT preparation, N5 to N1 (JLPT 対策)](https://www.italki.com/en/teacher/8512356): from USD $19. Planned backwards from the exam date; vocabulary, grammar, reading and listening
+- [Single 30-minute Zoom lesson](https://buymeacoffee.com/nihongosayuri/e/527226): USD $20. No italki account needed. Pay online, then agree on a time and receive a Zoom link
+
+## How to book
+
+- [Book on italki](https://www.italki.com/en/teacher/8512356): best for ongoing study. Choose an open slot in the schedule and send a request. Payment uses italki credits. Lessons run in italki Classroom or Zoom
+- [Book on Buy Me a Coffee](https://buymeacoffee.com/nihongosayuri/e/527226): best for a single lesson without creating an italki account. Check out first, then agree on a time. The lesson runs on Zoom
+- When booking, students are asked to say how long they have studied, which textbooks they have used, and what they want to work on
+- Payment always goes through the platform, never to the teacher directly
+- Rescheduling and cancellation follow italki's policy; for the Buy Me a Coffee lesson, contact the teacher directly
+
+## Common questions
+
+- Complete beginners are welcome; lessons can start from hiragana and katakana
+- No textbook is required; materials are provided. Students who already own Minna no Nihongo or GENKI can follow that book instead
+- No extra software cost: italki Classroom and Zoom are free
+
+## Study materials
+
+- [JLPT N5 Kanji Practice Book (PDF)](https://buymeacoffee.com/nihongosayuri/e/561932): USD $6.99. All 121 N5 kanji, 279 pages, printable as many times as needed
+
+## Optional
+
+- [Blog and podcast](https://blog.nihongo-sayuri.com/): articles and audio for Japanese learners
+- [にほんごタイム](https://study.nihongo-sayuri.com/): Sayuri's study site for learners
+- [Student reviews on italki](https://www.italki.com/en/teacher/8512356): all public reviews
